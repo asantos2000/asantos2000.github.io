@@ -1,0 +1,413 @@
+.dark .screenless-article,
+.dark .screenless-article h1,
+.dark .screenless-article h2,
+.dark .screenless-article h3,
+.dark .screenless-article strong,
+.dark .screenless-article b {
+	color: #e2e8ec;
+}
+
+.dark .screenless-article a {
+	color: #8dd5c4;
+}
+
+.dark .screenless-article .caption,
+.dark .screenless-article .triple span,
+.dark .screenless-article .pair span,
+.dark .screenless-article .small {
+	color: #b6c4ca;
+}
+
+.dark .screenless-article .kicker,
+.dark .screenless-article .check {
+	color: #8dd5b8;
+}
+
+.dark .screenless-article blockquote {
+	color: #e2e8ec;
+	background: #233b34;
+}
+
+.dark .screenless-article .comparison th {
+	color: #e2e8ec;
+	background: #2a3945;
+}
+
+.dark .screenless-article .comparison tbody tr:nth-child(even) {
+	background: #202a30;
+}
+
+.dark .screenless-article .bubble {
+	background: #293740;
+}
+
+.dark .screenless-article .pending .check {
+	color: #b6c4ca !important;
+}
+
+.dark .screenless-article .diagram svg {
+	background: #f8fafb;
+	border-radius: 6px;
+}
+
+.dark .screenless-article .pair > div,
+.dark .screenless-article .diagram,
+.dark .screenless-article .simulation,
+.dark .screenless-article .taskbox,
+.dark .screenless-article .comparison td,
+.dark .screenless-article .comparison th,
+.dark .screenless-article .stage,
+.dark .screenless-article .pending,
+.dark .screenless-article .second {
+	border-color: #52616a;
+}
+
+.screenless-article, .screenless-article * {
+	box-sizing: border-box;
+}
+
+.screenless-article {
+	font-family: Lato,Arial,sans-serif;
+	color: #24313b;
+	font-size: 10.8pt;
+	line-height: 1.43;
+	margin: 0;
+}
+
+.screenless-article h1 {
+	font-size: 25pt;
+	line-height: 1.13;
+	margin: 0 0 13pt;
+	font-weight: 800;
+	letter-spacing: -.55pt;
+}
+
+.screenless-article h2 {
+	font-size: 17pt;
+	line-height: 1.2;
+	margin: 0 0 10pt;
+	font-weight: 800;
+	letter-spacing: -.25pt;
+	break-after: avoid;
+}
+
+.screenless-article h3 {
+	font-size: 11pt;
+	margin: 0 0 5pt;
+}
+
+.screenless-article p {
+	margin: 0 0 8pt;
+	orphans: 3;
+	widows: 3;
+}
+
+.screenless-article strong, .screenless-article b {
+	font-weight: 800;
+}
+
+.screenless-article em {
+	font-style: italic;
+}
+
+.screenless-article a {
+	color: #2b6a75;
+	text-decoration: none;
+	overflow-wrap: anywhere;
+}
+
+.screenless-article blockquote {
+	border-left: 3px solid #438d76;
+	margin: 9pt 0 11pt;
+	padding: 8pt 11pt;
+	background: #f1f6f3;
+	font-size: 10.6pt;
+	break-inside: avoid;
+}
+
+.screenless-article blockquote p {
+	margin: 0;
+}
+
+.screenless-article .chapter {
+	break-before: page;
+}
+
+.screenless-article .caption {
+	font-size: 8.5pt;
+	color: #66747c;
+	text-align: center;
+	line-height: 1.3;
+	margin-top: 7pt;
+}
+
+.screenless-article .triple, .screenless-article .pair {
+	display: flex;
+	gap: 10pt;
+	break-inside: avoid;
+}
+
+.screenless-article .triple>div {
+	width: 33.33%;
+	text-align: center;
+}
+
+.screenless-article .triple svg {
+	width: 100%;
+	height: 79pt;
+	display: block;
+	margin: 0 auto 4pt;
+}
+
+.screenless-article .triple span, .screenless-article .pair span {
+	display: block;
+	color: #66747c;
+	font-size: 9pt;
+	line-height: 1.3;
+}
+
+.screenless-article .triple p {
+	font-size: 9pt;
+	margin: 4pt 0 0;
+}
+
+.screenless-article .pair>div {
+	width: 50%;
+	padding: 11pt;
+	border: 1px solid #d8dfe3;
+	border-radius: 8pt;
+}
+
+.screenless-article .pair svg {
+	display: block;
+	width: 100%;
+	height: 105pt;
+	margin: 8pt 0;
+}
+
+.screenless-article .diagram {
+	padding: 10pt 14pt;
+	border: 1px solid #d8dfe3;
+	border-radius: 8pt;
+	break-inside: avoid;
+	margin: 9pt 0;
+}
+
+.screenless-article .diagram svg {
+	display: block;
+	height: 154pt;
+	width: 100%;
+}
+
+.screenless-article .diagram svg:nth-of-type(2) {
+	height: 186pt;
+}
+
+.screenless-article .second {
+	border-top: 1px solid #e3e7ea;
+	padding-top: 8pt;
+	margin-top: 7pt;
+}
+
+.screenless-article .figure {
+	break-inside: avoid;
+	margin: 9pt 0 10pt;
+}
+
+.screenless-article .comparison {
+	border-collapse: collapse;
+	width: 100%;
+	font-size: 10pt;
+	margin: 10pt 0 13pt;
+	break-inside: avoid;
+	line-height: 1.35;
+}
+
+.screenless-article .comparison th {
+	text-align: left;
+	color: #263c4b;
+	background: #eaf0f5;
+	font-weight: 800;
+}
+
+.screenless-article .comparison td, .screenless-article .comparison th {
+	padding: 7pt 8pt;
+	border-bottom: 1px solid #dce2e7;
+	vertical-align: top;
+}
+
+.screenless-article .comparison tbody tr:nth-child(even) {
+	background: #f7f9fa;
+}
+
+.screenless-article .stage {
+	display: flex;
+	gap: 11pt;
+	align-items: center;
+	margin: 0;
+	padding: 10pt 0;
+	border-bottom: 1px solid #e1e6e9;
+	break-inside: avoid;
+}
+
+.screenless-article .stage:last-child {
+	border-bottom: none;
+}
+
+.screenless-article .stage .icon {
+	width: 42pt;
+	height: 42pt;
+	padding: 6pt;
+	background: #f0f3f5;
+	border-radius: 8pt;
+	flex: none;
+}
+
+.screenless-article .stage svg {
+	width: 100%;
+	height: 100%;
+}
+
+.screenless-article .stage p {
+	margin: 3pt 0 0;
+}
+
+.screenless-article .simulation {
+	border: 1px solid #d8dfe3;
+	border-radius: 9pt;
+	padding: 12pt;
+	margin: 9pt 0;
+	break-inside: avoid;
+}
+
+.screenless-article .simheader {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 9pt;
+}
+
+.screenless-article .small {
+	font-size: 8.5pt;
+	color: #66747c;
+}
+
+.screenless-article .bubble {
+	background: #eef2f5;
+	border-radius: 10pt;
+	margin: 0 0 10pt 38pt;
+	padding: 9pt 12pt;
+}
+
+.screenless-article .taskbox {
+	border: 1px solid #d8dfe3;
+	border-radius: 7pt;
+	padding: 8pt 10pt;
+	margin: 6pt 0 8pt;
+}
+
+.screenless-article .task {
+	padding: 2.5pt 0;
+	font-size: 10pt;
+}
+
+.screenless-article .check {
+	color: #438d76;
+	font-weight: 800;
+	display: inline-block;
+	width: 15pt;
+}
+
+.screenless-article .pending {
+	border-top: 1px solid #e0e5e9;
+	margin-top: 5pt;
+	padding-top: 7pt;
+}
+
+.screenless-article .refs p {
+	padding-left: 17pt;
+	text-indent: -17pt;
+	overflow-wrap: anywhere;
+	margin-bottom: 11pt;
+}
+
+.screenless-article .lead {
+	color: #24313b;
+}
+
+.screenless-article .kicker {
+	font-size: 8.5pt;
+	color: #438d76;
+	font-weight: 800;
+	letter-spacing: 1.1pt;
+	margin-bottom: 8pt;
+	text-transform: uppercase;
+}
+
+.screenless-article .compact p {
+	margin-bottom: 6pt;
+}
+
+.screenless-article .compact blockquote {
+	margin: 6pt 0 8pt;
+	padding: 6pt 9pt;
+}
+
+.screenless-article .compact h2 {
+	margin-top: 12pt;
+	margin-bottom: 7pt;
+}
+
+.screenless-article .compact .figure {
+	margin-top: 7pt;
+}
+
+@media screen {
+	.screenless-article {
+		max-width: 850px;
+		margin: 40px auto;
+		padding: 0 24px;
+		font-size: 16px;
+		line-height: 1.65;
+	}
+
+	.screenless-article h1 {
+		font-size: 36px;
+	}
+
+	.screenless-article h2 {
+		font-size: 26px;
+	}
+
+	.screenless-article .chapter {
+		margin-top: 42px;
+	}
+
+	.screenless-article .diagram svg {
+		height: 230px;
+	}
+
+	.screenless-article .diagram svg:nth-of-type(2) {
+		height: 290px;
+	}
+
+	.screenless-article .triple svg {
+		height: 120px;
+	}
+
+	.screenless-article .pair svg {
+		height: 160px;
+	}
+
+	.screenless-article .comparison {
+		font-size: 14px;
+	}
+
+	.screenless-article .caption, .screenless-article .triple span, .screenless-article .pair span, .screenless-article .small {
+		font-size: 13px;
+	}
+
+	.screenless-article .task {
+		font-size: 14px;
+	}
+}
