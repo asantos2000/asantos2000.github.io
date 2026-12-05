@@ -3,7 +3,7 @@
 title: "Estado da arte de intent-driven software development (IDSD/IDD) até 25 de novembro de 2026"
 description: "A literatura disponível até **25 de novembro de 2026** não sustenta a conclusão de que *intent-driven development* (IDD) ou *intent-driven software development* (IDSD) constitua, neste momento, um paradigma acadêmico consolidado com definição canônica, processo estabilizado, terminologia consensual, corpo empírico próprio e instrumentos de avaliação amplamente aceitos."
 pubDate: "Nov 26 2026"
-heroImage: "../../assets/blog-placeholder-3.jpg"
+heroImage: "../../assets/post-11.jpg"
 
 ---
 

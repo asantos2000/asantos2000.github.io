@@ -3,7 +3,7 @@
 title: "Estado da arte de Goal-Oriented Requirements Engineering e sua relação com intent-driven software development"
 description: "Investigação sobre Goal-Oriented Requirements Engineering, GORE, como uma tradição autônoma de engenharia de requisitos e, em seguida, examina sua relação com o emergente intent-driven software development, IDSD."
 pubDate: "Nov 26 2026"
-heroImage: "../../assets/blog-placeholder-2.jpg"
+heroImage: "../../assets/post-10.jpg"
 
 ---
 
