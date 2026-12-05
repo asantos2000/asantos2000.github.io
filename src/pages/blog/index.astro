@@ -73,6 +73,23 @@ const posts = (await getCollection('blog')).sort(
 	<body>
 		<Header />
 		<main class="max-w-4xl mx-auto px-4 py-12">
+			<section class="mb-12" aria-labelledby="published-articles-title">
+				<h2 id="published-articles-title" class="text-2xl font-bold mb-4 text-gray-900 dark:text-white">
+					Artigos publicados
+				</h2>
+				<a
+					href="/artigos/ibm-ceo-study-2026-resumo.html"
+					class="group block rounded-xl border border-gray-200 dark:border-gray-700 p-6 no-underline transition-colors hover:border-accent"
+				>
+					<h3 class="title text-xl font-bold text-gray-900 dark:text-white group-hover:text-accent transition-colors">
+						Principais achados do IBM CEO Study 2026
+					</h3>
+					<p class="mt-3 text-gray-600 dark:text-gray-300">
+						Leia o resumo dos principais achados do estudo.
+					</p>
+					<span class="mt-4 inline-block text-accent">Ler artigo →</span>
+				</a>
+			</section>
 			<section>
 				<ul class="grid grid-cols-1 md:grid-cols-2 gap-8 list-none p-0">
 					{
