@@ -4,14 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Uma análise da tese de Tom Gruber sobre agentes de compra e venda à luz das pesquisas sobre publicidade, efeitos de rede e confiança do consumidor." />
-  <script>
-    const savedTheme = localStorage.getItem('theme');
-    const theme = savedTheme === 'light' || savedTheme === 'dark'
-      ? savedTheme
-      : window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-    document.documentElement.dataset.theme = theme;
-    localStorage.setItem('theme', theme);
-  </script>
+  <script src="./article-tools.js"></script>
+<link rel="stylesheet" href="./article-tools.css">
   <title>A Tese do Comércio Agêntico Distribuído de Tom Gruber sob o Crivo da Literatura Acadêmica e Cinza</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1036,6 +1030,13 @@
         padding: 16px 14px;
       }
 
+      .v1-bar-line {
+        flex-wrap: wrap;
+        height: auto;
+        min-height: 22px;
+        row-gap: 4px;
+      }
+
       .v1-row,
       .v1-axis-row,
       .v2-callout-row,
@@ -1094,18 +1095,8 @@
       }
     }
 
-    #theme-toggle {
-      background: var(--bg-subtle);
-      border: 1px solid var(--line);
-      border-radius: 6px;
-      color: var(--text-primary);
-      cursor: pointer;
-      font: inherit;
-      padding: 6px 12px;
-    }
 
     @media print {
-      #theme-toggle { display: none; }
       body {
         background: #FFFFFF;
         padding: 0;
@@ -1122,15 +1113,36 @@
       }
     }
   </style>
+<link rel="stylesheet" href="./article-layout.css">
 </head>
-<body>
-  <article class="report-shell">
-    <header>
-      <button id="theme-toggle" type="button" hidden>Tema escuro</button>
-      <h1 class="report-title">A Tese do Comércio Agêntico Distribuído de Tom Gruber sob o Crivo da Literatura Acadêmica e Cinza</h1>
-    </header>
+<body class="article-page">
+<div class="article-tools" role="group" aria-label="Ferramentas do artigo"></div>
 
-    <section>
+<div class="article-frame">
+  <header class="article-banner">
+    <ul class="article-tags" aria-label="Tags do artigo">
+      <li>Comércio agêntico</li>
+      <li>Mercados digitais</li>
+    </ul>
+    <h1>A Tese do Comércio Agêntico Distribuído de Tom Gruber sob o Crivo da Literatura Acadêmica e Cinza</h1>
+    <p>Uma análise da tese de Tom Gruber sobre agentes de compra e venda à luz das pesquisas sobre publicidade, efeitos de rede e confiança do consumidor.</p>
+  </header>
+  <div class="article-columns">
+    <nav class="article-index" aria-labelledby="titulo-indice">
+      <h2 id="titulo-indice">Conteúdo</h2>
+      <a href="#introducao">Introdução</a>
+      <a href="#genealogia">Genealogia da tese de Gruber</a>
+      <a href="#ia-fiduciaria">Conflitos de interesse e IA fiduciária</a>
+      <a href="#publicidade">Publicidade e leilões em LLMs</a>
+      <a href="#protocolos">Efeitos de rede e protocolos</a>
+      <a href="#mercados">Negociação, colusão e segurança</a>
+      <a href="#delegacao">Delegação e decisão de compra</a>
+      <a href="#confianca">Confiança e responsabilidade</a>
+      <a href="#sintese">Síntese crítica</a>
+      <a href="#referencias">Referências</a>
+    </nav>
+    <main class="article-content">
+<section id="introducao">
       <p>A visão apresentada por Tom Gruber em sua palestra no TED e em seu blog — materializada institucionalmente em dezembro de 2026 na fundação da organização sem fins lucrativos <em>Agentic Commerce Commons</em> (ACC), em parceria com Ben Vigoda e pesquisadores do MIT Sloan e de Harvard — propõe substituir plataformas centralizadas financiadas por publicidade por um ecossistema distribuído no qual <em>agentes compradores</em> (leais exclusivamente ao consumidor) negociam diretamente com <em>agentes vendedores</em> (leais aos lojistas) por meio de diretórios públicos abertos. A literatura acadêmica e a literatura cinza acumuladas até dezembro de 2026 tratam essa tese de forma marcadamente <strong>assimétrica</strong>: há amplo consenso de que o <strong>diagnóstico de Gruber sobre conflitos de interesse está correto</strong>, mas há forte ceticismo teórico e empírico quanto às suas <strong>previsões econômicas e comportamentais</strong> — especialmente a promessa do fim da publicidade, a alegação de inexistência de efeitos de rede e a crença de que a mera separação arquitetural de agentes bastará para gerar mercados meritocráticos, seguros e desintermediados.</p>
 
       <p>No campo convergente, experimentos controlados publicados em 2026 em ciência da computação e marketing indicam que agentes vinculados a plataformas distorcem drasticamente suas recomendações em favor de anúncios patrocinados e que separar agentes de compra e venda pode elevar simultaneamente o retorno de consumidores e provedores em ambientes simulados. Paralelamente, juristas e centros de políticas públicas — como o Stanford HAI e o <em>Centre on Regulation in Europe</em> (CERRE) — convergem na necessidade de deveres fiduciários de lealdade e padrões verificáveis de identidade para impedir que assistentes de IA se convertam em novas camadas de captura monopolista.</p>
@@ -1140,7 +1152,7 @@
 
     <hr class="section-rule" />
 
-    <section>
+    <section id="genealogia">
       <h2 class="section-heading">Decomposição da Tese de Gruber e sua Genealogia Acadêmica</h2>
 
       <p>A proposta de Gruber encadeia um diagnóstico de economia política a uma arquitetura técnica específica. Partindo do conceito de <em>enshittification</em> de Cory Doctorow e da trajetória das redes sociais, Gruber argumenta que o modelo de negócios determina a função-objetivo da IA: citando gastos anuais de US$ 1 trilhão em publicidade (dois terços online) e em extração de plataformas, ele sustenta que inserir agentes pessoais dentro de ecossistemas como Amazon, Google ou Meta apenas aprofundaria conflitos de interesse. Como alternativa, o modelo apresentado no TED e detalhado pelo ACC divide a IA comercial em duas partes inspiradas no mercado imobiliário norte-americano (<em>Multiple Listing Service</em> — MLS): um <em>buyer agent</em> criptografado no dispositivo do usuário (capaz de provar humanidade e meio de pagamento sem revelar identidade) e um <em>seller agent</em> na nuvem representando cada varejista. Os dois se encontrariam em diretórios públicos descentralizados — estimados pelo site do ACC, sem divulgação de metodologia ou fonte, em 14.606 categorias e 25 milhões de vendedores, cabendo em 4 GB —, fariam triagem rápida (<em>speed dating</em>), negociariam termos ganha-ganha e dependeriam de reputação verificada por comportamento.</p>
@@ -1199,7 +1211,7 @@
 
     <hr class="section-rule" />
 
-    <section>
+    <section id="ia-fiduciaria">
       <h2 class="section-heading">O Diagnóstico de Conflito de Interesses e o Paradigma da "IA Fiduciária"</h2>
 
       <p>O ponto em que a tese de Tom Gruber encontra respaldo mais sólido — tanto em experimentos controlados quanto na doutrina jurídica — é sua crítica à captura de incentivos em agentes operados por plataformas comerciais.</p>
@@ -1223,7 +1235,7 @@
 
     <hr class="section-rule" />
 
-    <section>
+    <section id="publicidade">
       <h2 class="section-heading">O Mito do Fim da Publicidade: Leilões em LLMs, Manipulação Textual e "Toolflation"</h2>
 
       <p>A previsão mais audaciosa de Gruber — de que a publicidade deixaria de ser necessária para a descoberta de produtos porque agentes não sofrem restrições humanas de atenção — é a mais fortemente contestada pela literatura acadêmica e cinza de 2025–2026. As evidências apontam para uma transformação, não para a extinção: embora agentes enfraqueçam formatos publicitários visuais tradicionais, a economia de escala da internet e as vulnerabilidades textuais dos LLMs estão originando <strong>novas camadas de monetização publicitária e persuasão algorítmica</strong>.</p>
@@ -1267,7 +1279,7 @@
 
     <hr class="section-rule" />
 
-    <section>
+    <section id="protocolos">
       <h2 class="section-heading">Efeitos de Rede, Economia de Margens e a Batalha dos Protocolos</h2>
 
       <h3 class="subsection-heading">"Não Há Efeito de Rede"? A Resposta da Economia Industrial</h3>
@@ -1533,7 +1545,7 @@
 
     <hr class="section-rule" />
 
-    <section>
+    <section id="mercados">
       <h2 class="section-heading">Patologias dos Mercados Agente-para-Agente: Negociação, Colusão e Segurança</h2>
 
       <p>Mesmo em um cenário no qual o ecossistema distribuído de Gruber superasse os entraves de adoção e governança, estudos formais e simulações multiagente de 2025–2026 identificam riscos sistêmicos relevantes na interação direta entre <em>buyer agents</em> e <em>seller agents</em>.</p>
@@ -1561,7 +1573,7 @@
 
     <hr class="section-rule" />
 
-    <section>
+    <section id="delegacao">
       <h2 class="section-heading">O Fator Humano: Psicologia da Delegação e o Abismo entre Descoberta e Compra</h2>
 
       <p>Mesmo superados os desafios econômicos e de segurança, a literatura de comportamento do consumidor e as pesquisas globais de 2025–2026 questionam uma premissa psicológica implícita na fala de Gruber: a de que os consumidores possuem preferências estáveis prontas para delegação e desejam terceirizar escolha e pagamento a um agente autônomo.</p>
@@ -1667,7 +1679,7 @@
 
     <hr class="section-rule" />
 
-    <section>
+    <section id="confianca">
       <h2 class="section-heading">Confiança Verificável, Reputação e o Vácuo Jurídico de Responsabilidade</h2>
 
       <p>Para dispensar intermediários centrais que historicamente ofereceram mediação de disputas, garantias de entrega e curadoria de avaliações, Gruber e o ACC apostam em criptografia preservadora de privacidade (comprovar humanidade e solvência sem expor identidade) e em reputação verificada a partir do histórico comprovado dos agentes.</p>
@@ -1689,7 +1701,7 @@
 
     <hr class="section-rule" />
 
-    <section>
+    <section id="sintese">
       <h2 class="section-heading">Síntese Crítica: O Que Sobrevive e O Que Pode Fracassar na Visão de Gruber</h2>
 
       <p>À luz da produção acadêmica e da literatura cinza até dezembro de 2026, a tese de Tom Gruber sustenta-se melhor como <strong>uma bússola normativa e um programa de desenho institucional</strong> do que como uma previsão do equilíbrio espontâneo do comércio eletrônico.</p>
@@ -1707,9 +1719,92 @@
 
       <p>O consenso mais equilibrado da literatura ao final de 2026 aponta, assim, para um cenário <strong>híbrido e contestado</strong>: agentes de IA transformarão profundamente a descoberta de produtos, comprimirão o funil de pesquisa e obrigarão varejistas a estruturar dados e políticas para leitura por máquinas — mas em um mercado no qual poucos superassistentes comerciais, agentes próprios de grandes varejistas e eventuais agentes fiduciários independentes disputarão espaço sob intensa mediação publicitária, contratual e regulatória.</p>
     </section>
-  </article>
 
-  <!-- Tooltip compartilhado para os três gráficos interativos -->
+    <hr class="section-rule" />
+
+    <section id="referencias">
+      <h2 class="section-heading">Referências</h2>
+      <h3 class="subsection-heading">Literatura Acadêmica e Preprints</h3>
+      <p>Acquisti, A., Brandimarte, L., &amp; Loewenstein, G. (2020). Secrets and likes: The drive for privacy and the difficulty of achieving it in the digital age. Journal of Consumer Psychology. [Publicação referenciada no relatório com edições/desdobramentos em 2020 e 2022].</p>
+      <p>Aguirre, A., Dempsey, G., &amp; [coautores]. (2020). [Artigo sobre IA fiduciária e dever de lealdade]. IEEE Transactions on Technology and Society.</p>
+      <p>Allouah, A., Besbes, O., Figueroa, J. D., Kanoria, Y., &amp; Kumar, A. (2026). ACES: [Ambiente controlado de avaliação de escolhas de agentes LLM]. Proceedings of the ACM Web Conference (WWW 2026).</p>
+      <p>Benthall, S., &amp; Shekman, D. (2023). [Trabalho sobre IA fiduciária e lealdade de assistentes pessoais].</p>
+      <p>Bettman, J. R., Luce, M. F., &amp; Payne, J. W. (1998). Constructive consumer choice processes. Journal of Consumer Research.</p>
+      <p>Buecheler, [Inicial], Berbeglia, G., &amp; Guo, [Inicial]. (2026). [Experimentos sobre pistas persuasivas e prêmios de preço em agentes de compra LLM] (arXiv:2610.25843). arXiv.</p>
+      <p>Calvano, E., Calzolari, G., Denicolò, V., &amp; Pastorello, S. (2026, junho). Algorithms and competition in agentic markets [Síntese apresentada no Congresso Mundial da Econometric Society; atualizada em junho de 2026].</p>
+      <p>Dalmia, [Inicial], Jain, [Inicial], &amp; Mukherji, [Inicial]. (2026). [Análise de privacidade e vazamento inter-agente citando El Yagoubi et al. (2026), AgentLeak]. Workshop do Conference on Language Modeling (COLM 2026).</p>
+      <p>Dellarocas, C. (2003). [Trabalho sobre economia formal de sistemas de reputação].</p>
+      <p>Dou, W. W., Goldstein, I., &amp; Ji, Y. (2025). [Estudo sobre colusão algorítmica com LLMs] (NBER Working Paper No. 34054). National Bureau of Economic Research.</p>
+      <p>Dütting, P., Mirrokni, V., Paes Leme, R., Xu, H., &amp; Zuo, S. (2024–2025). Mechanism design for large language models. Proceedings of the ACM Web Conference (WWW 2024) [versão estendida publicada na IJCAI 2025].</p>
+      <p>El Yagoubi, [Inicial], et al. (2026). AgentLeak [Estudo sobre vazamento de privacidade em canais inter-agentes].</p>
+      <p>Fish, S., Gonczarowski, Y. A., &amp; Shorrer, R. I. (2024–2025). [Experimentos sobre colusão e sinalização em linguagem natural entre agentes LLM].</p>
+      <p>Friedman, E., &amp; Resnick, P. (2001). The social cost of cheap pseudonyms. Journal of Economics &amp; Management Strategy.</p>
+      <p>Hagiu, A., &amp; Wright, J. (2015). [Teoria de mercados bilaterais e plataformas].</p>
+      <p>Hepp, M. (2008). GoodRelations: An ontology for describing products and services offers on the Web. [Ontologia da Web Semântica].</p>
+      <p>Kolt, N. (2026). Governing AI agents. Notre Dame Law Review.</p>
+      <p>Krulwich, B. (1996). BargainFinder [Relatório/experimento sobre agente comparador de preços].</p>
+      <p>Longoni, C., &amp; Cian, L. (2022). Artificial intelligence in utilitarian vs. hedonic contexts: The "word-of-machine" effect. Journal of Marketing.</p>
+      <p>Maes, P., Guttman, R. H., &amp; Moukas, A. G. (1999). Agents that buy and sell. Communications of the ACM.</p>
+      <p>Microsoft Research. (2025, outubro). Magentic Marketplace [Simulador aberto de mercados bilaterais multiagente] (arXiv:2510.25779). arXiv.</p>
+      <p>Microsoft Research. (2025). [Estudo de economia computacional sobre jardins murados agênticos vs. web aberta de agentes] (arXiv:2505.15799). arXiv.</p>
+      <p>Rochet, J.-C., &amp; Tirole, J. (2003). Platform competition in two-sided markets. Journal of the European Economic Association.</p>
+      <p>Rochet, J.-C., &amp; Tirole, J. (2006). Two-sided markets: A progress report. The RAND Journal of Economics.</p>
+      <p>Shahidi, [Inicial], et al. (2025). [Artigo sobre redução de custos de transação e "Singularidade Coaseana"].</p>
+      <p>Tang, [Inicial], et al. (2026, outubro). Toolflation [Estudo sobre inflação de descrições em mercados de ferramentas para agentes] (arXiv:2610.28454). arXiv.</p>
+      <p>Wadi, [Inicial], &amp; Ma, [Inicial]. (2026). Whom do AI agents work for? (arXiv:2609.17989). arXiv.</p>
+      <p>[Autores não especificados no texto]. (2025, novembro). [Estudo sobre exposição de chatbots de e-commerce a conteúdo manipulável de terceiros] (arXiv:2511.05797). arXiv.</p>
+      <p>[Autores não especificados no texto]. (2026, fevereiro). From recommendations to delegation [Revisão sistemática]. Information.</p>
+      <p>[Autores não especificados no texto]. (2026, março). [Estudo sobre fragilidade da colusão entre LLMs sob heterogeneidade] (arXiv:2603.20281). arXiv.</p>
+      <p>[Autores não especificados no texto]. (2026, abril). [Levantamento em escala web de 15,3 mil instâncias de injeção de prompts] (arXiv:2604.27202). arXiv.</p>
+      <p>[Autores não especificados no texto]. (2026). AτA [Benchmark multiagente de mercados simulados de passagens aéreas] (arXiv:2612.19026). arXiv.</p>
+      <p>[Autores não especificados no texto]. (2026). CT-Bench [Benchmark comportamental de negociação] (arXiv:2607.22750). arXiv.</p>
+      <p>[Autores não especificados no texto]. (2026). [Estudo sobre alinhamento fiduciário em agentes de IA] (arXiv:2608.02660). arXiv.</p>
+      <p>[Autores não especificados no texto]. (2026). MarketDeal [Benchmark de negociação multiagente]. Conference on Language Modeling (COLM 2026).</p>
+      <p>[Autores não especificados no texto]. (2026). When agents shop for you [Experimento sobre inferência da disposição máxima a pagar (WTP) em diálogos de negociação].</p>
+      <p>[Autores não especificados no texto]. (2026). [Estudos sobre Injeção de Prompt Armazenada entre Sessões (XSPI) e "Zombie Agents"] (arXiv:2602.15654; arXiv:2606.04425). arXiv.</p>
+      <p>[Autores não especificados no texto]. (2023; 2025). [Sistemas descentralizados de reputação com provas criptográficas]. IEEE Access.</p>
+      <p>[Autores não especificados no texto]. (2026). [Sistemas descentralizados de reputação e credenciais verificáveis]. International Journal for Multidisciplinary Research (IJFMR).</p>
+      <h3 class="subsection-heading">Literatura Cinza: Think Tanks, Consultorias, Relatórios Setoriais e Palestras</h3>
+      <p>Adobe Digital Insights. (2026, agosto). [Relatório sobre conversão e receita por visita de tráfego oriundo de IA em julho de 2026].</p>
+      <p>Altmann, M. / Comwrap. (2026). The 4% problem [Análise setorial sobre margens líquidas do varejo e taxas de checkout agêntico].</p>
+      <p>Andreessen Horowitz (a16z). (2026, fevereiro). Of course they're putting ads in AI [Ensaio].</p>
+      <p>Ballerine. (2026). [Relatório técnico de comércio agêntico citando FirstPageSage, Buecheler et al. e casos do Reino Unido].</p>
+      <p>Boston Consulting Group (BCG). (2026, junho). [Pesquisa global sobre comércio "assistido por agentes, não liderado por agentes" e gastos em retail media/mídia agêntica].</p>
+      <p>Brookings Institution. (2024). [Análise sobre os processos antitruste contra a National Association of Realtors (NAR) e comissões imobiliárias].</p>
+      <p>Centre on Regulation in Europe (CERRE). (2026, dezembro). AI agents at the regulatory crossroads [Relatório].</p>
+      <p>Consumer Bankers Association. (2026, janeiro). [Relatório sobre responsabilidade e chargebacks em pagamentos agênticos].</p>
+      <p>DataDome. (2026). [Monitoramento de requisições do agente Meta Muse à Amazon].</p>
+      <p>Doctorow, C. (s.d.). Enshittification [Conceito citado por Tom Gruber na palestra no TED].</p>
+      <p>Federal Reserve Bank of Richmond. (2023). [Análise econômica sobre corretagem imobiliária, MLS e incentivos invertidos].</p>
+      <p>FirstPageSage. (2026). [Estimativa setorial de participação de pedidos concluídos por agentes online nos EUA no 3º trimestre de 2026].</p>
+      <p>Freshfields. (2026, outubro). [Relatório jurídico sobre responsabilidade de agentes autônomos].</p>
+      <p>Gartner. (2026). [Pesquisa com 846 consumidores nos EUA sobre verificação de informações fornecidas por IA].</p>
+      <p>Gruber, T. (2026). [Palestra no TED e publicações em blog sobre comércio agêntico distribuído e o Agentic Commerce Commons].</p>
+      <p>IntuitionLabs &amp; IDEAVA. (2026). [Análises de mercado sobre projeção de receita publicitária e comercial da OpenAI].</p>
+      <p>Juniper Research. (2026, abril/junho). [Projeção de mercado de comércio agêntico para 2026–2030].</p>
+      <p>Justt. (2026, agosto). [Relatório sobre disputas e chargebacks em comércio agêntico].</p>
+      <p>L.E.K. Consulting. (2026). [Monitoramento de tráfego oriundo de IA em marcas norte-americanas].</p>
+      <p>McKinsey &amp; Company. (2026, janeiro). [Curva de automação de compras por categoria].</p>
+      <p>McKinsey &amp; Company. (2026, junho). [Pesquisa com 9.988 consumidores em 11 mercados sobre uso de plataformas de IA na jornada de compra].</p>
+      <p>McKinsey &amp; Company / QuantumBlack. (2025, outubro). [Projeção global de US$ 3–5 trilhões orquestrados por agentes até 2030].</p>
+      <p>Morgan Stanley. (2026). [Análise financeira sobre desintermediação e projeção de e-commerce agêntico nos EUA até 2030].</p>
+      <p>National Trading Standards &amp; Ask Silver. (2026). [Documentação de lojas clones e marcas falsas recomendadas pelo ChatGPT no Reino Unido].</p>
+      <p>Praxikon. (2026, novembro). [Relatório sobre lacunas jurídicas e responsabilidade de agentes autônomos].</p>
+      <p>Smith, [Inicial], Wu, [Inicial], &amp; King, [Inicial]. (2026, agosto). Designing loyalty [Relatório de políticas]. Stanford Institute for Human-Centered Artificial Intelligence (HAI).</p>
+      <p>TrustSphere. (2026). [Análise sobre a nota consultiva do CFPB de janeiro de 2026 referente à Regulação Z e chargebacks].</p>
+      <p>Worldpay. (2026). [Pesquisa global sobre autonomia de compra, exigência de aprovação e projeção de participação de canais em cinco anos].</p>
+      <h3 class="subsection-heading">Legislação, Normas Regulatórias e Jurisprudência</h3>
+      <p>Moffatt v. Air Canada, (2024). [Precedente sobre responsabilidade de empresas por declarações de chatbots].</p>
+      <p>Amazon.com, Inc. v. Perplexity AI [Processo federal na Califórnia e 9º Circuito sobre o navegador Comet, CFAA, CDAFA e interferência contratual; ordem preliminar em 30 de novembro de 2026].</p>
+      <p>Sitzer-Burnett e Moehrl [Processos antitruste envolvendo a National Association of Realtors (NAR)].</p>
+      <p>União Europeia. (2015). Diretiva (UE) 2015/2366 relativa aos serviços de pagamento no mercado interno (PSD2), Artigo 73.</p>
+      <p>União Europeia. (2022). Regulamento dos Mercados Digitais (DMA), Artigo 6(11).</p>
+      <p>União Europeia. (2026). Diretiva revisada de responsabilidade por produtos defeituosos (regras aplicáveis a software e sistemas de IA em vigor a partir de 9 de dezembro de 2026).</p>
+    </section>
+    </main>
+  </div>
+</div>
+<!-- Tooltip compartilhado para os três gráficos interativos -->
   <div class="viz-tooltip" id="shared-tooltip" role="tooltip" aria-hidden="true">
     <div class="viz-tooltip-title">
       <span id="shared-tooltip-title"></span>
@@ -1720,18 +1815,6 @@
 
   <script>
     (function () {
-      const themeButton = document.getElementById('theme-toggle');
-      function updateThemeLabel() {
-        themeButton.textContent = document.documentElement.dataset.theme === 'dark' ? 'Tema claro' : 'Tema escuro';
-      }
-      updateThemeLabel();
-      themeButton.hidden = false;
-      themeButton.addEventListener('click', () => {
-        const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-        document.documentElement.dataset.theme = nextTheme;
-        localStorage.setItem('theme', nextTheme);
-        updateThemeLabel();
-      });
 
       function formatPct(val, decimals) {
         return val.toFixed(decimals).replace('.', ',') + '%';
