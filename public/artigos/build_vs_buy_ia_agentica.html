@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pesquisa de literatura científica e de mercado sobre a transformação da decisão Build vs. Buy na era da IA agêntica.">
+<title>Build vs. Buy na era da IA agêntica</title>
+<script src="./article-tools.js"></script>
+<link rel="stylesheet" href="./article-tools.css">
+<style>
+:root{color-scheme:light;--bg:#f4f6f8;--paper:#fff;--ink:#213248;--muted:#5f7184;--line:#dbe3ea;--navy:#15364f;--blue:#2455a4;--teal:#317b66;--green:#23845b;--amber:#a66d25;--red:#b85b50;--soft:#eef3f7;--shadow:0 10px 32px rgba(25,54,79,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:26px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.68}a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:#163b7c}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #b88d45;outline-offset:3px}h1,h2,h3,h4{line-height:1.28;color:var(--navy);scroll-margin-top:12px}h2{font-family:Georgia,serif;font-size:clamp(1.5rem,2.5vw,2.02rem);margin:36px 0 14px}h3{font-size:1.21rem;margin:26px 0 12px}h4{font-size:1.02rem;margin:18px 0 8px}.part{padding:23px 26px;background:linear-gradient(90deg,#15364f,#2b5e70);color:white;font-family:Georgia,serif;font-size:1.7rem;margin:52px 0 26px;border-radius:8px;line-height:1.32;scroll-margin-top:20px}.lead{font-size:1.12rem;color:#31475d}p{margin:12px 0 16px}ul,ol{margin:10px 0 20px;padding-left:24px}li{margin:5px 0}strong{font-weight:700;color:#1c384c}blockquote{margin:25px 0;padding:17px 22px;border-left:4px solid var(--teal);background:#eff7f3;border-radius:0 7px 7px 0;color:#23563f;font-size:1.06rem}blockquote strong{color:inherit}.grid{display:grid;gap:14px}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.card,.visual{border:1px solid var(--line);background:var(--paper);border-radius:11px;padding:19px;box-shadow:0 3px 12px rgba(30,60,84,.035);min-width:0}.visual{margin:23px 0 25px;padding:22px}.visual h3,.visual h4{margin:0 0 12px}.kpi{font-size:clamp(1.8rem,3.2vw,2.45rem);line-height:1.12;font-weight:750;letter-spacing:-.04em;color:var(--navy);margin:8px 0;font-variant-numeric:tabular-nums}.positive{color:var(--green)}.warning{color:var(--amber)}.caption,figcaption{font-size:.86rem;line-height:1.5;color:var(--muted);margin:7px 0 0}.caption a{word-break:break-word}.tag{display:inline-block;background:#e4eef9;color:#2455a4;border:1px solid #d1e1f4;border-radius:20px;padding:3px 10px;margin:5px 0;font-weight:650;font-size:.78rem}.tag.good{background:#e0f1e7;color:#226c49;border-color:#cfe6d9}.tag.caution{background:#f8eedc;color:#835716;border-color:#eedab8}.tag.neutral{background:#edf0f2;color:#596c7b}.tag.info{background:#e0edf6;color:#285f86}.table-wrap{overflow-x:auto;margin:17px 0 24px;border:1px solid var(--line);border-radius:8px}table{width:100%;border-collapse:collapse;font-size:.93rem;line-height:1.5}th{background:#e9eff4;color:var(--navy);text-align:left;font-weight:700}td,th{padding:11px 13px;vertical-align:top;border-bottom:1px solid #e3eaf0}tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#f8fafb}td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.flow{display:grid;gap:8px;text-align:center}.node{padding:15px 18px;border:1px solid var(--line);border-radius:9px;background:#fff;text-align:center;font-weight:650;line-height:1.42}.node .caption{font-weight:400}.node.soft{background:#eef3f7}.node.green{background:#d7eee0;color:#235e45;border-color:#c2dfcc}.node.blue{background:#dbe8f7;color:#294e77;border-color:#cadcf0}.node.gold{background:#f5e6cb;color:#78521d;border-color:#ecdbba}.node.dark{background:#2455a4;color:white;border-color:#2455a4}.node.dark strong{color:white}.node.dark .caption{color:#e1ecfb}.node.navy{background:#284c64;color:white;border-color:#284c64}.node.navy .caption{color:#dceaf1}.arrow{font-size:1.2rem;color:#748b98;line-height:1.15;text-align:center;height:23px}.bar-item{margin:14px 0}.bar-label{display:flex;justify-content:space-between;gap:12px;font-weight:650;font-size:.94rem;line-height:1.35;margin-bottom:6px}.track{height:22px;background:#e8edf1;border-radius:5px;overflow:hidden}.fill{height:100%;border-radius:5px;background:#5988b7;transition:width 180ms ease}.fill.green{background:#448c79}.fill.amber{background:#bf8439}.fill.gray{background:#8793a3}.fill.red{background:#c26759}.track.thin{height:9px;border-radius:99px}.split{display:flex;height:31px;overflow:hidden;border-radius:5px;margin:10px 0 15px;background:#e8edf1}.split span{display:flex;justify-content:center;align-items:center;color:#fff;font-weight:650;font-size:.85rem;min-width:0}.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:.86rem;color:var(--muted);margin:12px 0}.dot{width:12px;height:12px;border-radius:3px;display:inline-block;margin-right:5px;vertical-align:-1px}.legend-row{display:flex;align-items:center;padding:5px 0;gap:9px;font-size:.92rem}.legend-row b{margin-left:auto}.study{display:grid;grid-template-columns:76px 1fr;gap:17px;margin:18px 0;padding:16px;border:1px solid var(--line);border-radius:9px}.study-icon{background:#eaf0f4;color:#365971;border-radius:8px;text-align:center;padding:14px 6px;font-size:12px}.study-icon svg{width:32px;height:32px}.study h4{margin:0 0 6px}.seg{display:flex;background:#edf1f4;border-radius:7px;padding:4px;gap:4px;margin:13px 0 18px;flex-wrap:wrap}.seg button{border:0;border-radius:5px;color:#4e6478;flex:1;min-width:80px;padding:8px;background:transparent;font-size:.9rem;font-weight:650}.seg button[aria-pressed="true"]{background:white;box-shadow:0 1px 4px rgba(0,0,0,.1);color:#244e64}.chart-svg{width:100%;height:auto;display:block;max-width:650px;margin:auto}.metric-row{display:flex;align-items:center;gap:20px}.metric-row svg{flex:0 0 112px;width:112px}.metric-row>div{flex:1}.compare-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px;text-align:center}.vertical-track{height:110px;width:74px;margin:10px auto 0;background:#e8edf1;border-radius:7px;display:flex;align-items:flex-end;overflow:hidden}.vertical-fill{width:100%;background:#568cbd}.cells{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;width:min(100%,205px);margin:12px auto}.cells span{aspect-ratio:1;background:#c5ccd5;border-radius:4px}.cells .used{background:#388d75}.cells.small{grid-template-columns:repeat(3,1fr);width:min(100%,123px);margin:40px auto}.sim-control{margin:13px 0}.sim-control label{display:flex;gap:8px;justify-content:space-between;align-items:end;font-size:.92rem;font-weight:650}.sim-control output{color:var(--navy);white-space:nowrap;font-variant-numeric:tabular-nums}input[type=range]{width:100%;margin:7px 0;accent-color:#367e6b}.outcome{background:#eaf3f1;border:1px solid #d6e7df;padding:17px;border-radius:8px;margin:16px 0}.reason{background:#eff3f7;border-left:3px solid #5083a4;border-radius:6px;padding:14px 16px}.assessment{padding:10px 0 14px;border-bottom:1px solid var(--line)}.assessment:last-child{border-bottom:0}.assessment strong{display:block;margin-bottom:4px}.ref{padding-left:22px;text-indent:-22px;overflow-wrap:anywhere;font-size:.91rem;line-height:1.65;margin:14px 0}.source{font-size:.86rem;color:var(--muted)}.source a{word-break:break-word}.equation{text-align:center;font-family:Georgia,serif;font-size:1.25rem;margin:18px 0}.callout{background:#f1f6f8;border-radius:8px;padding:17px;border:1px solid #d9e5e9}.note{font-size:.89rem;color:var(--muted)}@media(max-width:900px){.two,.three,.compare-columns{grid-template-columns:1fr}}@media(max-width:560px){.two,.three,.compare-columns{grid-template-columns:1fr}.visual{padding:15px}.metric-row{gap:12px}.part{font-size:1.4rem;padding:18px}.table-wrap{font-size:.86rem}.sim-control label{align-items:start;flex-direction:column}.cells.small{margin:16px auto}}
+@media print{body{background:white;font-size:10pt;line-height:1.45}h2,h3,h4{break-after:avoid}table,.visual,.study,blockquote,.card{break-inside:avoid}.visual{box-shadow:none}.track,.fill,.node,.split,.part,.tag,.cells span,.vertical-track,.vertical-fill{print-color-adjust:exact;-webkit-print-color-adjust:exact}.ref a{color:#213248}a{text-decoration:none}svg{max-height:265px}}
+</style>
+<style media="screen">
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #101923; --paper: #192836; --ink: #e2edf4; --muted: #b0bfcc;
+    --blue: #2455a4; --line: #465969;
+  }
+  [data-theme="dark"] :is(.card, .visual, .node:not(.green,.blue,.gold,.dark,.navy,.soft)) { background: var(--paper); }
+  [data-theme="dark"] :is(h2, h3, .kpi, blockquote) { color: var(--ink); }
+  [data-theme="dark"] blockquote { background: #233544; }
+  [data-theme="dark"] .table-wrap th { background: #233544; }
+</style>
+<link rel="stylesheet" href="./article-layout.css">
+</head>
+<body class="article-page">
+<div class="article-tools" role="group" aria-label="Ferramentas do artigo"></div>
+
+<div class="article-frame">
+  <header class="article-banner">
+    <ul class="article-tags" aria-label="Tags do artigo">
+      <li>Economia do software</li>
+      <li>IA agêntica</li>
+    </ul>
+    <h1>Build vs. Buy na era da IA agêntica: uma transformação na economia do software corporativo</h1>
+    <p>Pesquisa de literatura científica e de mercado · Dezembro de 2026</p>
+  </header>
+  <div class="article-columns">
+    <nav class="article-index" aria-labelledby="titulo-indice">
+      <h2 id="titulo-indice">Conteúdo</h2>
+      <a href="#resumo">Resumo executivo</a>
+      <a href="#hipotese">1. Formulação da hipótese</a>
+      <a href="#parte-1">Parte I. Fundamentação teórica</a>
+      <a href="#por-que">2. Por que as empresas compram software?</a>
+      <a href="#parte-2">Parte II. O que a pesquisa demonstra</a>
+      <a href="#dois-estudos">3. Dois estudos que investigam diretamente a tese</a>
+      <a href="#fronteira">4. A fronteira econômica do software</a>
+      <a href="#produtividade">5. A IA realmente aumenta a produtividade?</a>
+      <a href="#entrega">6. Gerar código não é o mesmo que entregar software</a>
+      <a href="#qualidade">7. Qualidade e dívida técnica</a>
+      <a href="#parte-3">Parte III. Evidências de mercado</a>
+      <a href="#compras">8. As empresas realmente estão deixando de comprar software?</a>
+      <a href="#saas">9. O mercado de SaaS está realmente encolhendo?</a>
+      <a href="#parte-4">Parte IV. Implicações econômicas e arquiteturais</a>
+      <a href="#modelo">10. A revisão do modelo econômico tradicional</a>
+      <a href="#simulacao">11. Simulação do custo total de propriedade</a>
+      <a href="#hibrido">12. A emergência de um modelo híbrido de arquitetura</a>
+      <a href="#dependencia">13. O paradoxo da dependência tecnológica</a>
+      <a href="#especificacao">14. A transferência do ativo estratégico</a>
+      <a href="#parte-5">Parte V. Aplicação prática em instituições financeiras</a>
+      <a href="#candidatas">15. Quais aplicações são candidatas ao desenvolvimento interno?</a>
+      <a href="#processo">16. Um processo revisado de decisão Build vs. Buy</a>
+      <a href="#pesquisa">17. Proposta de pesquisa empírica</a>
+      <a href="#parte-6">Parte VI. Conclusões</a>
+      <a href="#avaliacao">18. Avaliação das hipóteses</a>
+      <a href="#conclusoes">19. As principais conclusões</a>
+      <a href="#consideracoes">20. Considerações finais</a>
+      <a href="#referencias">Referências</a>
+    </nav>
+    <main class="article-content">
+<section id="resumo">
+<h2>Resumo executivo</h2>
+<p class="lead">A tese apresentada nos artigos do <em>IT Brew</em>, segundo a qual a inteligência artificial está tornando o desenvolvimento interno de software economicamente mais atrativo, encontra respaldo em pesquisas científicas e levantamentos de mercado publicados entre 2023 e 2026.</p>
+<p>Destacam-se dois trabalhos acadêmicos que investigam diretamente essa questão:</p>
+<ul><li>Klotz (2026), <em>The Buy-or-Build Decision, Revisited: How Agentic AI Changes the Economics of Enterprise Software</em>.</li><li>Malo et al. (2026), <em>The Customer Is the Builder: How AI Coding Agents Are Rewriting the Economics of Software</em>.</li></ul>
+<p>Ambos propõem uma revisão dos fundamentos econômicos da decisão de desenvolver ou adquirir software.</p>
+<div class="grid two">
+<div class="card"><div class="caption">Compras de software evitadas</div><div class="kpi positive">32%</div><p>Dos respondentes relataram que suas organizações deixaram de adquirir pelo menos um produto ou funcionalidade por poder desenvolvê-lo com IA.</p><div class="caption">McKinsey, 2026 · 1.719 participantes</div></div>
+<div class="card"><div class="caption">Produtividade dos desenvolvedores</div><div class="kpi positive">+26,08%</div><p>De tarefas concluídas em três experimentos controlados realizados em grandes empresas.</p><div class="caption">Cui et al., 2026 · 4.867 desenvolvedores</div></div>
+<div class="card"><div class="caption">Preferência por desenvolvimento interno</div><div class="kpi">56%</div><p>Dos decisores de TI preferem desenvolver internamente a maior parte de suas aplicações.</p><div class="caption">Futurum, 2026 · 830 decisores</div></div>
+<div class="card"><div class="caption">Soluções corporativas de IA adquiridas</div><div class="kpi">76%</div><p>Das soluções de IA eram adquiridas externamente, em vez de desenvolvidas internamente.</p><div class="caption">Menlo Ventures, 2025 · 495 decisores</div></div>
+</div>
+<p class="source">Fontes: <a href="#ref-tinkoff">Tinkoff et al. (2026)</a>, <a href="#ref-cui">Cui et al. (2026)</a>, <a href="#ref-kirkpatrick">Kirkpatrick (2026)</a> e <a href="#ref-menlo25">Menlo Ventures (2025)</a>.</p>
+<p>Os resultados não são contraditórios: as pesquisas investigam populações, produtos e decisões diferentes.</p>
+<p>A principal conclusão desta pesquisa é que <strong>a IA está deslocando a fronteira econômica entre desenvolver e comprar software, mas ainda não existem evidências suficientes de uma substituição generalizada do mercado de SaaS</strong>.</p>
+<p>Há, contudo, indícios de uma transformação estrutural na divisão de responsabilidades entre organizações consumidoras, fornecedores de software e provedores de inteligência artificial.</p>
+</section>
+<section id="hipotese"><h2>1. Formulação da hipótese de pesquisa</h2>
+<p>Os artigos de Monsanto (2026a, 2026b) permitem formular a seguinte hipótese:</p>
+<blockquote>A redução dos custos e do tempo de desenvolvimento de software, proporcionada pela inteligência artificial generativa e por agentes de programação, torna economicamente viável o desenvolvimento interno de capacidades anteriormente adquiridas de fornecedores especializados.</blockquote>
+<p>Essa hipótese pode ser decomposta em cinco proposições verificáveis.</p>
+<div class="table-wrap"><table><thead><tr><th>Hipótese</th><th>Proposição</th><th>Evidência disponível</th></tr></thead><tbody>
+<tr><td>H1</td><td>A IA aumenta a produtividade no desenvolvimento de software.</td><td>Favorável, mas dependente do contexto</td></tr>
+<tr><td>H2</td><td>A IA reduz o custo total de propriedade do software desenvolvido internamente.</td><td>Parcial e insuficiente no longo prazo</td></tr>
+<tr><td>H3</td><td>A redução das barreiras de desenvolvimento influencia decisões de aquisição.</td><td>Favorável</td></tr>
+<tr><td>H4</td><td>O desenvolvimento interno substituirá uma parcela significativa do SaaS tradicional.</td><td>Inconclusiva</td></tr>
+<tr><td>H5</td><td>A importância estratégica das competências internas de engenharia, especificação e governança aumentará.</td><td>Fundamentação teórica e indícios empíricos</td></tr>
+</tbody></table></div>
+<h3>Método da pesquisa</h3>
+<p>Foi realizada uma revisão narrativa da literatura, contemplando estudos experimentais, meta-análises, artigos conceituais, documentos de trabalho acadêmicos e pesquisas de mercado disponíveis até 30 de dezembro de 2026.</p>
+<p>Foram priorizadas fontes primárias e estudos que apresentassem metodologia, população investigada e resultados quantitativos. Distinguiu-se a evidência experimental das declarações de executivos, estimativas comerciais e projeções.</p>
+<p>Não se trata de uma revisão sistemática com protocolo PRISMA, mas de uma síntese crítica das evidências disponíveis e diretamente relacionadas à hipótese.</p>
+</section>
+<h2 class="part" id="parte-1">Parte I. Fundamentação teórica</h2>
+<section id="por-que"><h2>2. Por que as empresas compram software?</h2>
+<p>A decisão de <em>Build vs. Buy</em>, também denominada <em>Make-or-Buy</em>, precede a indústria de software. Seus fundamentos remontam à teoria econômica da firma.</p>
+<h3>2.1. Ronald Coase e os custos de transação</h3>
+<p>Em 1937, Ronald Coase publicou <em>The Nature of the Firm</em>, investigando por que determinadas atividades econômicas são realizadas internamente pelas organizações, enquanto outras são contratadas no mercado.</p>
+<p>Coase argumentou que utilizar o mercado também implica custos, como selecionar fornecedores, negociar condições comerciais, estabelecer contratos e coordenar sua execução (<a href="#ref-coase">Coase, 1937</a>).</p>
+<p>Aplicando essa teoria ao software, uma empresa compra um produto quando considera que a aquisição e a utilização são mais vantajosas do que organizar internamente sua produção e manutenção.</p>
+<figure class="visual flow"><div class="grid two"><div class="node"><h3>Build</h3><div class="caption">Produção interna</div><p>Desenvolvimento<br>Manutenção<br>Infraestrutura<br>Coordenação interna<br>Governança</p></div><div class="node"><h3>Buy</h3><div class="caption">Aquisição no mercado</div><p>Licenciamento<br>Contratação<br>Integração<br>Customização<br>Dependência do fornecedor</p></div></div><div class="arrow">↓</div><div class="node soft">Decisão econômica<div class="caption">Comparação dos custos, riscos e benefícios das alternativas</div></div></figure>
+<p>A IA interfere nessa equação ao modificar o custo de organizar a produção interna de software.</p>
+<h3>2.2. Oliver Williamson e a especificidade dos ativos</h3>
+<p>Williamson (1991) ampliou o trabalho de Coase, distinguindo três formas de governança econômica: mercado, hierarquia e arranjos híbridos.</p>
+<p>A especificidade dos ativos é um fator importante nessa análise. Quanto mais uma solução depende de conhecimentos, processos e investimentos particulares de determinada organização, maior pode ser a vantagem de manter seu controle internamente (<a href="#ref-williamson">Williamson, 1991</a>).</p>
+<p>Por exemplo, uma instituição financeira pode apresentar necessidades semelhantes às de seus concorrentes quanto ao processamento da folha de pagamento, mas possuir regras particulares para avaliação de risco, precificação, elegibilidade de clientes e distribuição de produtos.</p>
+<p>Essa teoria ajuda a explicar por que o desenvolvimento interno sempre foi relevante para capacidades de negócio específicas, mesmo antes da IA generativa.</p>
+<p>O que está mudando é o custo de materializar essas capacidades em software.</p>
+<h3>2.3. A teoria dos recursos e a vantagem competitiva</h3>
+<p>A <em>Resource-Based View</em> (RBV), proposta por Barney (1991), considera que a vantagem competitiva sustentável depende de recursos organizacionais valiosos, raros, difíceis de imitar e de substituir.</p>
+<p>Mata et al. (1995) aplicaram essa teoria à tecnologia da informação, questionando se a tecnologia proprietária, por si só, seria capaz de sustentar uma vantagem competitiva. Os autores atribuíram particular importância às competências gerenciais relacionadas à TI (<a href="#ref-barney">Barney, 1991</a>; <a href="#ref-mata">Mata et al., 1995</a>).</p>
+<p>Na era da IA, essa perspectiva torna-se especialmente relevante.</p>
+<p>Se empresas concorrentes passam a ter acesso aos mesmos modelos de linguagem e agentes de programação, o diferencial pode estar menos na capacidade de gerar código e mais no conhecimento que cada organização consegue incorporar ao software.</p>
+<p>Esse conhecimento inclui seus processos, regras de negócio, dados, critérios de decisão, políticas e capacidade de governança.</p>
+</section>
+<h2 class="part" id="parte-2">Parte II. O que a pesquisa científica demonstra</h2>
+<section id="dois-estudos"><h2>3. Dois estudos que investigam diretamente a tese</h2>
+<h3>3.1. The Buy-or-Build Decision, Revisited</h3>
+<div class="study"><div class="study-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 2h9l5 5v15H5z"/><path d="M14 2v6h5M8 12h8M8 16h8"/></svg><br>Artigo científico<br>2026</div><div><h4>David Klotz</h4><em>The Buy-or-Build Decision, Revisited: How Agentic AI Changes the Economics of Enterprise Software</em><div class="caption">Hochschule der Medien, Stuttgart</div><span class="tag">Pesquisa conceitual · Preprint</span><br><a href="https://arxiv.org/abs/2604.26482">Acessar artigo completo ↗</a></div></div>
+<p>Publicado em abril de 2026, o trabalho de Klotz é provavelmente um dos mais diretamente relacionados à questão levantada pelos artigos do <em>IT Brew</em>.</p>
+<p>O autor fundamenta sua análise na teoria dos custos de transação e na teoria dos recursos, reavaliando sete fatores tradicionais da decisão de <em>Build vs. Buy</em>.</p>
+<div class="table-wrap"><table><thead><tr><th>Fator</th><th>Efeito potencial da IA</th></tr></thead><tbody>
+<tr><td>Custo total</td><td>Redução do esforço de implementação</td></tr><tr><td>Diferenciação estratégica</td><td>Maior viabilidade de soluções particulares</td></tr><tr><td>Especificidade dos ativos</td><td>Menor custo de personalização</td></tr><tr><td>Dependência de fornecedores</td><td>Transferência parcial da dependência para provedores de IA</td></tr><tr><td>Time-to-market</td><td>Desenvolvimento e experimentação mais rápidos</td></tr><tr><td>Qualidade e conformidade</td><td>Necessidade de mecanismos adicionais de verificação</td></tr><tr><td>Competência organizacional</td><td>Novas capacidades técnicas e de governança</td></tr>
+</tbody></table></div>
+<p>O autor propõe quatro categorias de aplicações, considerando sua complexidade, especificidade e exposição regulatória.</p>
+<figure class="visual"><h3>Impacto da IA sobre a decisão de compra</h3><div class="caption">Tipologia proposta por Klotz (2026)</div>
+<div class="bar-item"><div class="bar-label"><span>Utilitários genéricos</span><span class="positive">Alto</span></div><div class="track thin"><div class="fill green" style="width:92%"></div></div><div class="caption">Scripts, conversores e pequenas automações</div></div>
+<div class="bar-item"><div class="bar-label"><span>Aplicações diferenciadoras</span><span class="positive">Alto</span></div><div class="track thin"><div class="fill green" style="width:92%"></div></div><div class="caption">Capacidades específicas da organização</div></div>
+<div class="bar-item"><div class="bar-label"><span>Aplicações padronizadas e reguladas</span><span class="warning">Baixo</span></div><div class="track thin"><div class="fill amber" style="width:30%"></div></div><div class="caption">Soluções sujeitas a requisitos rigorosos de conformidade</div></div>
+<div class="bar-item"><div class="bar-label"><span>Sistemas críticos de registro</span><span style="color:#b85b50">Muito baixo</span></div><div class="track thin"><div class="fill red" style="width:12%"></div></div><div class="caption">ERP, core banking e sistemas transacionais críticos</div></div>
+<figcaption>Escala visual qualitativa, sem valores percentuais medidos.</figcaption></figure>
+<p>Klotz também argumenta que o desenvolvimento interno assistido por IA constitui uma forma híbrida de governança: a organização mantém a propriedade da aplicação, mas pode depender de modelos e infraestrutura externos.</p>
+<p>A conclusão é que a chamada <em>SaaSocalypse</em>, entendida como a obsolescência generalizada do SaaS, está superestimada (<a href="#ref-klotz">Klotz, 2026</a>).</p>
+<p><strong>Limitação:</strong> trata-se de uma pesquisa conceitual. A tipologia e suas recomendações ainda requerem validação empírica em organizações de diferentes setores.</p>
+<h3>3.2. The Customer Is the Builder</h3>
+<div class="study"><div class="study-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 2h9l5 5v15H5z"/><path d="M14 2v6h5M8 17v-3M12 17v-6M16 17v-4"/></svg><br>Artigo científico<br>2026</div><div><h4>Ripon Chandra Malo, Zimeng Yu e Tong Qiu</h4><em>The Customer Is the Builder: How AI Coding Agents Are Rewriting the Economics of Software</em><br><span class="tag">Pesquisa empírica e conceitual · Preprint</span><br><a href="https://arxiv.org/abs/2610.30307">Acessar artigo completo ↗</a></div></div>
+<p>Publicado em outubro de 2026, esse trabalho introduz um conceito particularmente relevante: a <strong>fronteira de substituição de software</strong> (<em>software substitution frontier</em>).</p>
+<p>Essa fronteira corresponde ao conjunto de funcionalidades que uma organização consegue desenvolver e manter com qualidade aceitável e custo inferior ao da aquisição.</p>
+<p>Os autores diferenciam três fenômenos:</p>
+<figure class="visual flow"><div class="node">Criação de software<div class="caption">A organização consegue construir uma aplicação funcional.</div></div><div class="arrow">↓</div><div class="node">Substituição tecnicamente viável<div class="caption">A aplicação atende aos requisitos de qualidade, operação e custo.</div></div><div class="arrow">↓</div><div class="node dark">Substituição comercial efetiva<div class="caption">A organização cancela, reduz ou evita uma aquisição de software.</div></div></figure>
+<p>Entre os resultados, a pesquisa identificou 575 potenciais alternativas de código aberto a produtos comerciais selecionados, mas ressalvou que a equivalência funcional ainda necessita de validação independente.</p>
+<p>Também observou que a criação acelerada de software não está acompanhada, na mesma proporção, de evidências de substituição comercial (<a href="#ref-malo">Malo et al., 2026</a>).</p>
+</section>
+<section id="fronteira"><h2>4. A fronteira econômica do software</h2>
+<p>O conceito de fronteira de substituição permite compreender visualmente como a evolução da IA pode transformar o mercado.</p>
+<figure class="visual"><h3>Expansão da fronteira de desenvolvimento interno</h3>
+<div class="seg" role="group" aria-label="Cenário da fronteira"><button type="button" data-frontier="before" aria-pressed="false">Antes da IA</button><button type="button" data-frontier="current" aria-pressed="true">Com IA</button><button type="button" data-frontier="future" aria-pressed="false">Cenário futuro</button></div>
+<svg class="chart-svg" viewBox="0 0 420 320" role="img" aria-label="Fronteira conceitual de desenvolvimento interno conforme complexidade e exigências operacionais">
+<rect x="54" y="18" width="350" height="252" rx="5" fill="#f2e3ce"/>
+<path id="frontier-fill" d="M54 270 L54 80 Q200 112 301 270 Z" fill="#a5dbc0"/>
+<path d="M54 168 Q117 196 173 270" stroke="#327d61" stroke-width="1.5" stroke-dasharray="5 5" fill="none"/>
+<path id="frontier-mid" d="M54 80 Q200 112 301 270" stroke="#327d61" stroke-width="3" fill="none"/>
+<path id="frontier-future" d="M54 30 Q270 51 398 270" stroke="#327d61" stroke-width="3" fill="none" display="none"/>
+<g font-size="13" font-weight="700"><text x="69" y="238" fill="#1b513c">Build</text><text x="350" y="42" fill="#855419">Buy</text></g>
+<g font-size="12" fill="#203040"><circle cx="87" cy="256" r="4"/><text x="93" y="249">Scripts</text><circle cx="148" cy="226" r="4"/><text x="154" y="219">Automação</text><circle cx="193" cy="197" r="4"/><text x="199" y="189">Workflows</text><circle cx="257" cy="168" r="4"/><text x="263" y="159">Módulos ERP</text><circle cx="351" cy="113" r="4"/><text x="345" y="104" text-anchor="end">Core banking</text></g>
+<path d="M54 12 V270 H409" stroke="#43576a" stroke-width="1.4" fill="none"/>
+<g font-size="11" fill="#43576a"><text x="48" y="18" text-anchor="end">Alta</text><text x="48" y="268" text-anchor="end">Baixa</text><text x="54" y="287">Baixa</text><text x="404" y="287" text-anchor="end">Alta</text><text x="229" y="308" text-anchor="middle" font-weight="600" font-size="13">Complexidade da solução</text><text transform="translate(15 147) rotate(-90)" text-anchor="middle" font-weight="600" font-size="13">Exigências operacionais</text></g>
+</svg>
+<p id="frontier-status" aria-live="polite">A IA pode tornar viável a construção de soluções mais complexas, anteriormente adquiridas de fornecedores.</p>
+<figcaption>Modelo conceitual elaborado a partir de Malo et al. (2026). As posições dos exemplos são ilustrativas e o cenário futuro não constitui uma previsão empírica.</figcaption>
+</figure>
+<p>A fronteira não é necessariamente igual para todas as empresas. Uma instituição com plataforma de engenharia madura, experiência no domínio e mecanismos automatizados de governança possui condições diferentes das de uma organização sem essas competências.</p>
+</section>
+<section id="produtividade"><h2>5. A IA realmente aumenta a produtividade?</h2>
+<p>Essa é uma das hipóteses com maior quantidade de evidências experimentais disponíveis.</p>
+<h3>5.1. Experimento com GitHub Copilot</h3>
+<p>Peng et al. (2023) realizaram um experimento controlado no qual desenvolvedores deveriam implementar um servidor HTTP em JavaScript.</p>
+<p>O grupo que utilizou GitHub Copilot apresentou uma redução de 55,8% no tempo de execução. Entretanto, o experimento envolvia uma tarefa delimitada, não o desenvolvimento e a operação de uma aplicação corporativa completa (<a href="#ref-peng">Peng et al., 2023</a>).</p>
+<h3>5.2. Experimentos em grandes empresas</h3>
+<p>Cui et al. (2026), em artigo publicado no periódico <em>Management Science</em>, realizaram três experimentos de campo na Microsoft, Accenture e em outra empresa da Fortune 100.</p>
+<p>A análise conjunta de 4.867 desenvolvedores identificou um aumento de 26,08% nas tarefas concluídas pelos profissionais que utilizavam assistência de IA. Os ganhos foram maiores entre desenvolvedores menos experientes (<a href="#ref-cui">Cui et al., 2026</a>).</p>
+<p>Esse estudo fornece evidência mais representativa do contexto empresarial do que experimentos realizados com tarefas isoladas.</p>
+<h3>5.3. O estudo da METR: quando a IA reduz a produtividade</h3>
+<p>Becker et al. (2025) obtiveram resultados distintos em um experimento randomizado com 16 desenvolvedores experientes, responsáveis por 246 tarefas em projetos maduros de código aberto.</p>
+<figure class="visual"><h3>Produtividade percebida versus produtividade observada</h3><div class="caption">Variação no tempo para concluir tarefas com o uso de IA</div>
+<svg class="chart-svg" viewBox="0 0 420 185" role="img" aria-label="Expectativa inicial: menos 24%; percepção posterior: menos 20%; resultado medido: mais 19%">
+<line x1="252" x2="252" y1="12" y2="158" stroke="#90a0af"/>
+<g font-size="12" fill="#213248"><text x="4" y="28">Expectativa inicial</text><text x="4" y="75">Percepção posterior</text><text x="4" y="122">Resultado medido</text></g>
+<rect x="170.4" y="34" width="81.6" height="20" rx="4" fill="#32966f"/><rect x="184" y="81" width="68" height="20" rx="4" fill="#32966f"/><rect x="252" y="128" width="64.6" height="20" rx="4" fill="#cf675b"/>
+<g font-size="13" font-weight="700" fill="#213248"><text x="162" y="49" text-anchor="end">−24%</text><text x="176" y="96" text-anchor="end">−20%</text><text x="324" y="143">+19%</text></g>
+<g font-size="11" fill="#5f7184"><text x="185" y="177" text-anchor="middle">Menos tempo</text><text x="319" y="177" text-anchor="middle">Mais tempo</text></g></svg><figcaption>Fonte: Becker et al. (2025).</figcaption></figure>
+<p>Apesar de os participantes acreditarem que trabalharam mais rapidamente, a utilização de IA aumentou em 19% o tempo necessário para concluir as tarefas (<a href="#ref-becker">Becker et al., 2025</a>).</p>
+<p>Em fevereiro de 2026, a METR publicou uma atualização indicando que ferramentas mais recentes provavelmente proporcionavam ganhos superiores aos observados no início de 2025. Entretanto, vieses de seleção e dificuldades de mensuração impediram uma estimativa confiável da magnitude dessa melhoria (<a href="#ref-metr">METR, 2026</a>).</p>
+<p>O estudo evidencia que o impacto depende, entre outros fatores, da maturidade do sistema, do conhecimento prévio do desenvolvedor e da complexidade das atividades.</p>
+<h3>5.4. Uma meta-análise de 23 estudos</h3>
+<p>Maier et al. (2026) analisaram 23 estudos científicos, totalizando 27 estimativas de efeito, para avaliar os impactos da IA generativa sobre produtividade e aprendizado de programação.</p>
+<p>A pesquisa encontrou um efeito positivo moderado sobre a produtividade:</p>
+<div class="equation" aria-label="g igual a 0,33; intervalo de confiança de 95% de 0,09 a 0,58"><i>g</i> = 0,33 &nbsp;;&nbsp; IC<sub>95%</sub> = [0,09; 0,58]</div>
+<p>O valor <i>g</i> representa uma diferença padronizada entre os grupos analisados, não um percentual de ganho de produtividade.</p>
+<p>Os resultados foram mais favoráveis em ambientes experimentais controlados do que em contextos empresariais e projetos de código aberto (<a href="#ref-maier">Maier et al., 2026</a>).</p>
+<p>Portanto, a literatura oferece respaldo à hipótese H1, mas não permite estabelecer um percentual universal de aumento da produtividade.</p>
+</section>
+<section id="entrega"><h2>6. Gerar código não é o mesmo que entregar software</h2>
+<p>Um dos estudos mais importantes para compreender essa distinção foi publicado pelo National Bureau of Economic Research (NBER).</p>
+<p>Demirer et al. (2026), no trabalho <em>Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools</em>, analisaram dados de mais de 500 mil desenvolvedores do GitHub.</p>
+<p>Os autores investigaram três gerações de ferramentas:</p>
+<ul><li>Autocompletar código.</li><li>Agentes de programação interativos.</li><li>Agentes de programação autônomos.</li></ul>
+<p>O estudo identificou ganhos expressivos na atividade de programação, mas demonstrou que esses ganhos diminuíam à medida que se aproximavam da entrega de software.</p>
+<figure class="visual"><h3>Ganhos na produção e entrega de software</h3><div class="caption">Efeitos cumulativos estimados para agentes autônomos de programação</div>
+<div class="bar-item"><div class="bar-label"><span>Commits</span><span class="positive">+240%</span></div><div class="track"><div class="fill green" style="width:100%"></div></div><div class="caption">Atividade de programação</div></div>
+<div class="bar-item"><div class="bar-label"><span>Projetos</span><span class="positive">+80%</span></div><div class="track"><div class="fill green" style="width:33.3333%"></div></div><div class="caption">Produção em nível de projeto</div></div>
+<div class="bar-item"><div class="bar-label"><span>Releases</span><span class="positive">+30%</span></div><div class="track"><div class="fill green" style="width:12.5%"></div></div><div class="caption">Entregas efetivas de software</div></div>
+<figcaption>Fonte: Demirer et al. (2026). As métricas representam resultados distintos, não etapas de conversão dos mesmos commits.</figcaption></figure>
+<p>Os ganhos foram atenuados por atividades complementares que continuavam dependendo das pessoas e dos processos organizacionais. Trata-se de um documento de trabalho baseado em estudo observacional com grupos comparáveis, não de um experimento randomizado (<a href="#ref-demirer">Demirer et al., 2026</a>).</p>
+<p>Essa pesquisa ajuda a explicar por que a redução do custo de codificação não se traduz automaticamente em uma redução proporcional do custo de entrega de um produto de software.</p>
+<p>A cadeia produtiva da engenharia de software inclui atividades que vão muito além da implementação.</p>
+<figure class="visual flow">
+<div class="node soft">Identificação da necessidade<div class="caption">Problema, objetivos e requisitos</div></div><div class="arrow">↓</div>
+<div class="node soft">Especificação<div class="caption">Regras, restrições e critérios de aceitação</div></div><div class="arrow">↓</div>
+<div class="node green">Implementação <span class="tag good">Aceleração direta</span><div class="caption">Geração e modificação de código</div></div><div class="arrow">↓</div>
+<div class="node soft">Verificação e validação<div class="caption">Testes, segurança e revisão</div></div><div class="arrow">↓</div>
+<div class="node soft">Implantação<div class="caption">Integração e disponibilização</div></div><div class="arrow">↓</div>
+<div class="node soft">Operação e evolução<div class="caption">Monitoramento, incidentes e manutenção</div></div>
+</figure>
+<p>Se a implementação torna-se substancialmente mais rápida, as demais atividades podem passar a representar os principais gargalos.</p>
+</section>
+<section id="qualidade"><h2>7. Qualidade e dívida técnica</h2>
+<p>A hipótese de redução do custo total de propriedade também deve considerar os efeitos sobre a qualidade do software produzido.</p>
+<p>Agarwal et al. (2026) investigaram longitudinalmente a adoção de agentes de programação em repositórios de código aberto, utilizando controles comparáveis.</p>
+<p>Os autores identificaram ganhos iniciais de velocidade em determinados contextos, mas também observaram aumentos persistentes em indicadores de complexidade e alertas de análise estática.</p>
+<div class="grid two"><div class="card"><div class="caption">Alertas de análise estática</div><div class="kpi warning">+18%</div></div><div class="card"><div class="caption">Complexidade cognitiva</div><div class="kpi warning">+35%</div></div></div>
+<p>Esses indicadores sugerem que parte dos ganhos imediatos pode ser comprometida por custos futuros de manutenção. O trabalho ainda é um preprint, e seus resultados não devem ser generalizados para todas as aplicações (<a href="#ref-agarwal">Agarwal et al., 2026</a>).</p>
+<p>O relatório DORA de 2025, fundamentado em respostas de aproximadamente cinco mil profissionais, também concluiu que a IA atua como um amplificador das capacidades organizacionais existentes. Organizações com engenharia madura conseguem aproveitar melhor seus benefícios, enquanto deficiências estruturais podem ser intensificadas (<a href="#ref-harvey">Harvey &amp; DeBellis, 2025</a>).</p>
+<p>A implicação é que <strong>a IA pode reduzir o custo marginal de produzir código sem reduzir, necessariamente, o custo marginal de produzir software confiável</strong>.</p>
+<p>Assim, a hipótese H2 permanece parcialmente sustentada, mas ainda requer investigações longitudinais sobre manutenção, incidentes, evolução, segurança e custos operacionais.</p>
+</section>
+<h2 class="part" id="parte-3">Parte III. Evidências de mercado</h2>
+<section id="compras"><h2>8. As empresas realmente estão deixando de comprar software?</h2>
+<h3>8.1. McKinsey: The State of AI in 2026</h3>
+<p>O levantamento global da McKinsey, publicado em agosto de 2026, oferece uma das evidências mais diretamente relacionadas à tese dos artigos do <em>IT Brew</em>.</p>
+<p>A pesquisa contabilizou 1.719 participantes de 97 países. Desses, 32% declararam que suas organizações haviam desistido de adquirir pelo menos um produto ou funcionalidade de software porque conseguiram desenvolvê-lo internamente utilizando agentes de programação (<a href="#ref-tinkoff">Tinkoff et al., 2026</a>).</p>
+<figure class="visual"><div class="metric-row"><svg viewBox="0 0 120 120" role="img" aria-label="32%"><circle cx="60" cy="60" r="45" stroke="#e0e6eb" stroke-width="15" fill="none"/><circle cx="60" cy="60" r="45" stroke="#32966f" stroke-width="15" stroke-dasharray="90.48 282.74" fill="none" transform="rotate(-90 60 60)"/><text x="60" y="66" font-size="24" text-anchor="middle" font-weight="700" fill="#213248">32%</text></svg><div><strong>Compras evitadas em razão da IA</strong><div class="caption">Proporção de respondentes cujas organizações relataram ter desistido de pelo menos uma aquisição.</div></div></div><div class="grid two" style="margin-top:19px"><div><div class="caption">Participantes</div><div class="kpi">1.719</div></div><div><div class="caption">Países representados</div><div class="kpi">97</div></div></div></figure>
+<p>Essa evidência sustenta a hipótese H3. Entretanto, não significa que 32% dos produtos de software foram substituídos, nem que as despesas com licenças diminuíram nessa proporção.</p>
+<p>Uma organização pode ter evitado a aquisição de uma única funcionalidade, preservando centenas de outros contratos.</p>
+<h3>8.2. Stack Overflow Developer Survey 2026</h3>
+<p>A pesquisa anual do Stack Overflow permite identificar quais tipos de soluções estão sendo desenvolvidos internamente.</p>
+<figure class="visual"><h3>Finalidades do desenvolvimento interno</h3><div class="caption">13.338 respondentes · Respostas múltiplas</div>
+<div class="bar-item"><div class="bar-label"><span>Pequenos scripts e automações</span><span>77,3%</span></div><div class="track"><div class="fill" style="width:77.3%"></div></div></div>
+<div class="bar-item"><div class="bar-label"><span>Ferramentas internas de equipes</span><span>63%</span></div><div class="track"><div class="fill" style="width:63%"></div></div></div>
+<div class="bar-item"><div class="bar-label"><span>Produtos destinados a clientes</span><span>54,4%</span></div><div class="track"><div class="fill" style="width:54.4%"></div></div></div>
+<div class="bar-item"><div class="bar-label"><span>Ferramentas entre equipes e plataformas</span><span>46%</span></div><div class="track"><div class="fill" style="width:46%"></div></div></div>
+<div class="bar-item"><div class="bar-label"><span>Substituição de fornecedores pagos</span><span>18,6%</span></div><div class="track"><div class="fill amber" style="width:18.6%"></div></div></div>
+<figcaption>Fonte: Stack Exchange Inc. (2026b). Dados sob licença <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. A pergunta contempla atividades realizadas e planejadas.</figcaption></figure>
+<p>Apenas 18,6% dos respondentes indicaram a substituição de fornecedores pagos entre as finalidades do desenvolvimento interno.</p>
+<p>Entretanto, entre aqueles envolvidos nessa atividade, 54,4% relataram utilizar IA como auxílio à construção (<a href="#ref-stack-a">Stack Exchange Inc., 2026a</a>, <a href="#ref-stack-b">2026b</a>).</p>
+<p>O desenvolvimento interno concentra-se, portanto, principalmente em ferramentas, automações e capacidades adicionais.</p>
+<p>Esses resultados aproximam-se do caso da Snyk, que construiu uma capacidade de negócio complementar ao ecossistema de software existente.</p>
+<h3>8.3. Futurum: preferência pelo desenvolvimento interno</h3>
+<p>A pesquisa da Futurum com 830 decisores globais de TI identificou que 56% preferiam desenvolver internamente a maior parte das aplicações empresariais no primeiro semestre de 2026.</p>
+<figure class="visual"><h3>Preferência declarada por desenvolvimento interno</h3><div class="compare-columns"><div><div class="caption">2º semestre de 2025</div><div class="kpi">56,6%</div><div class="vertical-track"><div class="vertical-fill" style="height:56.6%"></div></div></div><div><div class="caption">1º semestre de 2026</div><div class="kpi">56,0%</div><div class="vertical-track"><div class="vertical-fill" style="height:56%"></div></div></div></div><figcaption>Variação de −0,6 ponto percentual. Fonte: Kirkpatrick (2026).</figcaption></figure>
+<p>O percentual permaneceu praticamente estável em relação ao semestre anterior, apesar da evolução das ferramentas de programação assistida por IA (<a href="#ref-kirkpatrick">Kirkpatrick, 2026</a>).</p>
+<p>Essa estabilidade contraria a hipótese de uma mudança generalizada e imediata das preferências organizacionais.</p>
+<h3>8.4. ICONIQ: o predomínio da estratégia híbrida</h3>
+<p>A ICONIQ pesquisou mais de 130 líderes de empresas com faturamento anual superior a US$ 1 bilhão, principalmente nos setores de tecnologia e serviços financeiros.</p>
+<figure class="visual"><h3>Estratégias de aquisição e construção de soluções de IA</h3><div class="split" role="img" aria-label="45% comprar, 42% estratégia híbrida, 7% construir primeiro, 6% caso a caso"><span style="flex:45;background:#527fb0">45%</span><span style="flex:42;background:#3b927a">42%</span><span style="flex:7;background:#cb934b"></span><span style="flex:6;background:#9097a1"></span></div>
+<div class="legend-row"><i class="dot" style="background:#527fb0"></i>Comprar ferramentas disponíveis no mercado<b>45%</b></div>
+<div class="legend-row"><i class="dot" style="background:#3b927a"></i>Comprar soluções genéricas e construir as específicas<b>42%</b></div>
+<div class="legend-row"><i class="dot" style="background:#cb934b"></i>Priorizar o desenvolvimento interno<b>7%</b></div>
+<div class="legend-row"><i class="dot" style="background:#9097a1"></i>Decidir caso a caso<b>6%</b></div><figcaption>Fonte: ICONIQ (2026). Pesquisa sobre aquisição de ferramentas de IA.</figcaption></figure>
+<p>A pesquisa também registrou uma diferença relevante entre categorias de software: a substituição de fornecedores foi mais frequente em ferramentas de desenvolvimento e análise de dados do que em sistemas de ERP e recursos humanos (<a href="#ref-iconiq">ICONIQ, 2026</a>).</p>
+<p>Isso é consistente com a tipologia proposta por Klotz (2026), segundo a qual diferentes categorias de aplicações apresentam diferentes sensibilidades à redução dos custos de desenvolvimento.</p>
+</section>
+<section id="saas"><h2>9. O mercado de SaaS está realmente encolhendo?</h2>
+<p>Malo et al. (2026) analisaram dados das contas nacionais dos Estados Unidos para investigar mudanças na composição dos investimentos em software.</p>
+<figure class="visual"><h3>Participação no investimento em software nos Estados Unidos</h3><div class="caption">Percentual do investimento total por categoria</div>
+<svg class="chart-svg" viewBox="0 0 420 272" role="img" aria-label="Software de pacote adquirido: 46,3% em 2022 e 49,6% em 2025. Software desenvolvido para uso próprio: 14% e 13,3%, respectivamente.">
+<g fill="#5f7184" font-size="11"><text x="39" y="23" text-anchor="end">50%</text><text x="39" y="62" text-anchor="end">40%</text><text x="39" y="101" text-anchor="end">30%</text><text x="39" y="140" text-anchor="end">20%</text><text x="39" y="179" text-anchor="end">10%</text><text x="39" y="218" text-anchor="end">0%</text></g>
+<g stroke="#dbe3ea" stroke-width="1"><path d="M45 19H404M45 58H404M45 97H404M45 136H404M45 175H404M45 214H404"/></g>
+<g fill="#5988b7"><rect x="97" y="33.43" width="53" height="180.57" rx="3"/><rect x="267" y="20.56" width="53" height="193.44" rx="3"/></g><g fill="#41967c"><rect x="155" y="159.4" width="53" height="54.6" rx="3"/><rect x="325" y="162.13" width="53" height="51.87" rx="3"/></g>
+<g fill="#213248" font-size="12" font-weight="700" text-anchor="middle"><text x="123.5" y="27">46,3%</text><text x="181.5" y="153">14,0%</text><text x="293.5" y="14">49,6%</text><text x="351.5" y="156">13,3%</text></g><g font-size="12" fill="#5f7184" text-anchor="middle"><text x="152" y="236">2022</text><text x="322" y="236">2025</text></g>
+</svg><div class="legend"><span><i class="dot" style="background:#5988b7"></i>Software de pacote adquirido</span><span><i class="dot" style="background:#41967c"></i>Software desenvolvido para uso próprio</span></div><figcaption>Fonte: Malo et al. (2026), a partir de dados do Bureau of Economic Analysis (BEA). As duas categorias não representam a totalidade do investimento em software.</figcaption></figure>
+<p>Entre 2022 e 2025, não se observou uma transferência agregada dos investimentos em software adquirido para o desenvolvido internamente.</p>
+<p>Contudo, a mensuração econômica por despesas de produção pode ocultar ganhos de produtividade: uma equipe pode produzir mais aplicações com o mesmo orçamento, sem elevar sua participação no investimento total (<a href="#ref-malo">Malo et al., 2026</a>).</p>
+<h3>O crescimento de um novo mercado de software</h3>
+<p>O relatório <em>The State of Enterprise AI</em>, da Menlo Ventures, publicado em 2026, apresenta outra perspectiva.</p>
+<p>Segundo suas estimativas, os fornecedores nativos de IA estão conquistando participação em novas categorias, especialmente programação, mas fornecedores estabelecidos continuam relevantes em domínios nos quais já controlam os sistemas de registro organizacionais.</p>
+<figure class="visual"><h3>Participação estimada por categoria no mercado de aplicações de IA</h3>
+<div class="bar-item"><div class="bar-label"><span>Programação</span><span>4% / 96%</span></div><div class="split"><span style="flex:4;background:#647fa4"></span><span style="flex:96;background:#41967c">96%</span></div></div>
+<div class="bar-item"><div class="bar-label"><span>TI corporativa</span><span>91% / 9%</span></div><div class="split"><span style="flex:91;background:#647fa4">91%</span><span style="flex:9;background:#41967c"></span></div></div>
+<div class="bar-item"><div class="bar-label"><span>Ciência de dados</span><span>88% / 12%</span></div><div class="split"><span style="flex:88;background:#647fa4">88%</span><span style="flex:12;background:#41967c"></span></div></div>
+<div class="bar-item"><div class="bar-label"><span>Recursos humanos</span><span>68% / 32%</span></div><div class="split"><span style="flex:68;background:#647fa4">68%</span><span style="flex:32;background:#41967c">32%</span></div></div>
+<div class="legend"><span><i class="dot" style="background:#647fa4"></i>Fornecedores estabelecidos</span><span><i class="dot" style="background:#41967c"></i>Fornecedores nativos de IA</span></div><figcaption>Fonte: Menlo Ventures (2026). Participações estimadas nos respectivos segmentos de aplicações de IA, não no mercado total de software.</figcaption></figure>
+<p>A Menlo também estima que 55% dos gastos incrementais com IA em 2026 foram financiados por novos orçamentos, em vez de substituírem despesas anteriores com software ou trabalho (<a href="#ref-menlo26">Menlo Ventures, 2026</a>).</p>
+<p>A hipótese de substituição de SaaS deve, portanto, ser analisada juntamente com a hipótese de expansão do mercado total de software.</p>
+<p>A redução do custo de produção pode estimular a construção de aplicações que anteriormente não existiam porque não eram economicamente justificáveis.</p>
+</section>
+<h2 class="part" id="parte-4">Parte IV. Implicações econômicas e arquiteturais</h2>
+<section id="modelo"><h2>10. A revisão do modelo econômico tradicional</h2>
+<p>Historicamente, um fornecedor de software dilui seus custos de desenvolvimento entre múltiplos clientes.</p>
+<p>Por exemplo, desenvolver um produto que custe R$ 10 milhões e seja comercializado para mil organizações permite distribuir seu custo inicial por uma base muito maior do que aquela disponível para uma única organização consumidora.</p>
+<p>A IA pode reduzir essa vantagem em determinados segmentos, sobretudo quando o cliente utiliza apenas uma pequena fração da funcionalidade comercializada.</p>
+<p>Isso ocorre porque o cliente não precisa construir todo o produto do fornecedor. Precisa construir apenas os recursos necessários ao seu contexto.</p>
+<figure class="visual"><h3>Produto comercial versus necessidade específica</h3><div class="compare-columns"><div><strong>Produto comercial</strong><div class="cells" role="img" aria-label="25 funcionalidades, 6 utilizadas"><span class="used"></span><span class="used"></span><span></span><span></span><span></span><span class="used"></span><span class="used"></span><span></span><span></span><span></span><span></span><span></span><span class="used"></span><span class="used"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="caption">Conjunto abrangente de funcionalidades</div></div><div><strong>Solução interna</strong><div class="cells small" role="img" aria-label="6 funcionalidades necessárias"><span class="used"></span><span class="used"></span><span class="used"></span><span class="used"></span><span class="used"></span><span class="used"></span></div><div class="caption">Funcionalidades necessárias à organização</div></div></div><div class="legend" style="justify-content:center"><span><i class="dot" style="background:#388d75"></i>Utilizadas</span><span><i class="dot" style="background:#c5ccd5"></i>Não utilizadas</span></div><figcaption>Exemplo hipotético de escopo funcional. Não representa dados de utilização de um produto real.</figcaption></figure>
+<p>Essa diferença de escopo pode tornar o desenvolvimento interno economicamente viável mesmo quando a reprodução da totalidade do produto comercial seria inviável.</p>
+</section>
+<section id="simulacao"><h2>11. Simulação do custo total de propriedade</h2>
+<p>Para compreender o impacto dessa transformação, considere uma solução comercial hipotética e três alternativas de atendimento à mesma necessidade.</p>
+<figure class="visual" id="simulator"><h3>Simulador de Build vs. Buy</h3><div class="caption">Valores hipotéticos em milhares de reais. Altere os parâmetros para avaliar a sensibilidade da decisão.</div>
+<div class="sim-control"><label for="initial">Desenvolvimento tradicional <output for="initial" id="initial-label">R$ 600.000</output></label><input type="range" id="initial" min="100" max="1500" step="50" value="600"></div>
+<div class="sim-control"><label for="reduction">Redução do custo inicial com IA <output for="reduction" id="reduction-label">60%</output></label><input type="range" id="reduction" min="0" max="90" step="5" value="60"></div>
+<div class="sim-control"><label for="operation">Manutenção e operação interna/ano <output for="operation" id="operation-label">R$ 150.000</output></label><input type="range" id="operation" min="30" max="500" step="10" value="150"></div>
+<div class="sim-control"><label for="license">Licenciamento e operação comercial/ano <output for="license" id="license-label">R$ 300.000</output></label><input type="range" id="license" min="50" max="700" step="10" value="300"></div>
+<label>Horizonte de análise</label><div class="seg" role="group" aria-label="Horizonte de análise"><button type="button" data-year="1" aria-pressed="false">1 ano</button><button type="button" data-year="3" aria-pressed="true">3 anos</button><button type="button" data-year="5" aria-pressed="false">5 anos</button></div>
+<h3 id="cost-title">Custo total em 3 anos</h3>
+<div class="bar-item"><div class="bar-label"><span>Build tradicional</span><output id="traditional-label">R$ 1.050.000</output></div><div class="track"><div class="fill gray" id="traditional-bar" style="width:100%"></div></div></div>
+<div class="bar-item"><div class="bar-label"><span>Build assistido por IA</span><output id="assisted-label">R$ 690.000</output></div><div class="track"><div class="fill green" id="assisted-bar" style="width:65.714%"></div></div></div>
+<div class="bar-item"><div class="bar-label"><span>Buy</span><output id="buy-label">R$ 980.000</output></div><div class="track"><div class="fill" id="buy-bar" style="width:93.333%"></div></div></div>
+<div class="outcome" aria-live="polite"><div class="caption">Diferença entre Build com IA e Buy</div><div class="kpi positive" id="difference">R$ 290.000</div><div id="decision">O desenvolvimento assistido por IA é mais barato neste cenário.</div></div>
+<figcaption>Considera R$ 80 mil fixos de implantação e integração do produto adquirido. Não inclui desconto de fluxos de caixa, valor residual, riscos ou diferenças de valor funcional.</figcaption><button class="button no-print" type="button" id="reset" style="width:100%;margin-top:16px">Restaurar cenário inicial</button>
+<noscript><p class="note">Para alterar os parâmetros do simulador, habilite JavaScript. Os valores do cenário inicial permanecem visíveis.</p></noscript>
+</figure>
+<p>No cenário inicial, para três anos, observa-se que:</p>
+<div class="table-wrap"><table><thead><tr><th>Alternativa</th><th style="text-align:right">Custo total estimado</th></tr></thead><tbody><tr><td>Desenvolvimento tradicional</td><td class="num">R$ 1.050.000</td></tr><tr><td>Aquisição</td><td class="num">R$ 980.000</td></tr><tr><td>Desenvolvimento assistido por IA</td><td class="num">R$ 690.000</td></tr></tbody></table></div>
+<p>Antes da redução hipotética do custo inicial, a aquisição seria a alternativa de menor custo. Após a redução, o desenvolvimento interno passa a ser economicamente mais vantajoso.</p>
+<p>Entretanto, se a manutenção e a operação da solução própria custarem mais do que o previsto, essa vantagem pode desaparecer.</p>
+<p>Por essa razão, a avaliação de <em>Build vs. Buy</em> deve considerar o ciclo de vida completo, e não apenas a velocidade da primeira implementação.</p>
+</section>
+<section id="hibrido"><h2>12. A emergência de um modelo híbrido de arquitetura</h2>
+<p>Uma interpretação possível das evidências é que a unidade de decisão de <em>Build vs. Buy</em> tende a migrar da aplicação para a capacidade de negócio.</p>
+<p>Em vez de decidir se todo o CRM deve ser adquirido ou desenvolvido, a organização pode decidir separadamente como atender às capacidades de cadastro, relacionamento, qualificação, segmentação, recomendação e automação comercial.</p>
+<figure class="visual flow"><h3>Modelo centrado em capacidades de negócio</h3><div class="node navy">Objetivos e capacidades de negócio</div><div class="arrow">↓</div>
+<div class="grid three"><div class="node blue">Capacidade A<div class="caption">Adquirida</div></div><div class="node green">Capacidade B<div class="caption">Desenvolvida</div></div><div class="node gold">Capacidade C<div class="caption">Composta</div></div></div><div class="arrow">↓</div>
+<div class="node">Orquestração e composição<div class="caption">Agentes, workflows, regras, APIs e ferramentas MCP</div></div><div class="arrow">↕</div>
+<div class="grid three"><div class="node soft">Sistemas próprios</div><div class="node soft">Produtos SaaS</div><div class="node soft">Serviços de terceiros</div></div>
+<div class="node">Governança transversal<div class="caption">Segurança, identidade, conformidade e observabilidade</div></div></figure>
+<p>Esse modelo é coerente com o caso da Snyk e com a proposta de uma arquitetura <em>Screenless</em>, na qual agentes e serviços passam a compor capacidades de negócio fornecidas por diferentes sistemas.</p>
+<p>Não significa que todas as aplicações devam ser decompostas, mas que a análise de aquisição pode ocorrer em uma granularidade menor.</p>
+</section>
+<section id="dependencia"><h2>13. O paradoxo da dependência tecnológica</h2>
+<p>O desenvolvimento interno assistido por IA pode reduzir a dependência dos fornecedores tradicionais sem eliminar a dependência externa.</p>
+<figure class="visual"><div class="grid two"><div class="flow"><strong>Modelo SaaS</strong><div class="node">Organização</div><div class="arrow">↓</div><div class="node gold">Fornecedor SaaS</div><div class="arrow">↓</div><div class="node soft">Aplicação proprietária</div></div><div class="flow"><strong>Modelo Build com IA</strong><div class="node">Organização</div><div class="arrow">↓</div><div class="node green">Aplicação própria</div><div class="arrow">↓</div><div class="node soft">Provedores de IA e infraestrutura</div></div></div></figure>
+<p>A organização passa a controlar o artefato de software, mas pode continuar dependente das ferramentas que o produzem, das plataformas de execução e dos componentes utilizados.</p>
+<p>Essa dependência pode ser diferente conforme o modelo de implementação:</p>
+<div class="table-wrap"><table><thead><tr><th>Modelo</th><th>Dependência principal</th></tr></thead><tbody><tr><td>SaaS tradicional</td><td>Fornecedor da aplicação</td></tr><tr><td>Aplicação própria gerada por IA</td><td>Ferramentas de desenvolvimento e plataforma de execução</td></tr><tr><td>Aplicação que utiliza LLM em produção</td><td>Provedor de modelos e infraestrutura</td></tr><tr><td>Aplicação própria com modelos locais</td><td>Infraestrutura, modelos e competências internas</td></tr></tbody></table></div>
+<p>É importante distinguir software <strong>desenvolvido com IA</strong> de software <strong>que utiliza IA</strong>.</p>
+<p>Uma aplicação convencional construída com um agente de programação pode funcionar sem qualquer chamada a um LLM depois de implantada. Nesse caso, sua dependência do provedor de IA durante a execução pode ser inexistente.</p>
+</section>
+<section id="especificacao"><h2>14. A transferência do ativo estratégico: do código à especificação</h2>
+<p>Uma implicação particularmente relevante para a engenharia de software orientada à intenção é a possível redução do valor relativo do código como ativo organizacional.</p>
+<p>Se a implementação torna-se mais facilmente reproduzível, o valor estratégico pode concentrar-se nos artefatos que permitem reconstruí-la corretamente.</p>
+<figure class="visual"><h3>Uma possível mudança na localização do conhecimento organizacional</h3><div class="grid two">
+<div class="flow"><strong>Modelo centrado no código</strong><div class="node">Requisitos e documentação</div><div class="arrow">↓</div><div class="node" style="background:#64748b;color:white">Código-fonte<div class="caption" style="color:#edf4fa">Implementação e parte do conhecimento do negócio</div></div><div class="arrow">↓</div><div class="node">Aplicação</div></div>
+<div class="flow"><strong>Modelo centrado na intenção</strong><div class="node" style="background:#317b66;color:white">Conhecimento formalizado<div class="caption" style="color:#e6fff1">Intenções, regras, restrições e oráculos</div></div><div class="arrow">↓</div><div class="node">Agentes de engenharia</div><div class="arrow">↓</div><div class="node">Aplicação validada</div></div>
+</div><figcaption>Hipótese arquitetural derivada desta pesquisa, não um resultado experimental estabelecido.</figcaption></figure>
+<p>Nesse modelo, a organização deveria conseguir responder não apenas como determinada função foi implementada, mas também:</p>
+<ul><li>Por que a função existe?</li><li>Qual necessidade do negócio ela atende?</li><li>Qual política ou regulamentação fundamenta seu comportamento?</li><li>Quais são as restrições aplicáveis?</li><li>Como verificar que a implementação está correta?</li></ul>
+<p>A formalização dessas respostas permite que uma mesma especificação oriente a implementação própria, a seleção de um fornecedor ou a validação de uma solução produzida por agentes.</p>
+<p>Nesse contexto, o SBVR pode contribuir para estabelecer um vocabulário e uma representação explícita das regras de negócio, relativamente independentes das tecnologias escolhidas para executá-las.</p>
+<p>Essa proposta apresenta uma relação direta com a ideia de <em>Rationale Gate</em>: preservar o propósito e a justificativa das decisões de software, em vez de preservar apenas o código resultante.</p>
+</section>
+<h2 class="part" id="parte-5">Parte V. Aplicação prática em instituições financeiras</h2>
+<section id="candidatas"><h2>15. Quais aplicações são candidatas ao desenvolvimento interno?</h2>
+<p>Em uma instituição financeira, o grau de regulação não deve ser utilizado isoladamente para determinar a aquisição de uma solução. É necessário avaliar também se a instituição possui melhores condições de implementar, verificar e governar aquela capacidade.</p>
+<p>A tabela apresenta uma classificação arquitetural proposta, não uma recomendação universal de aquisição.</p>
+<div class="table-wrap"><table><thead><tr><th>Capacidade</th><th>Estratégia candidata</th><th>Justificativa</th></tr></thead><tbody>
+<tr><td>Automação administrativa</td><td>Build</td><td>Escopo delimitado e baixo custo de implementação</td></tr>
+<tr><td>Relatórios gerenciais específicos</td><td>Build</td><td>Conhecimento particular da organização</td></tr>
+<tr><td>Qualificação de clientes</td><td>Build + Buy</td><td>Combinação de inteligência própria com CRM</td></tr>
+<tr><td>Regras de elegibilidade de produtos</td><td>Build</td><td>Necessidade de controle das políticas de negócio</td></tr>
+<tr><td>Validação de conformidade regulatória</td><td>Build + Buy</td><td>Regras próprias combinadas com serviços especializados</td></tr>
+<tr><td>Onboarding de clientes</td><td>Build + Buy</td><td>Integração de fluxos próprios com serviços externos</td></tr>
+<tr><td>Folha de pagamento</td><td>Buy + Build</td><td>Processamento padronizado com extensões específicas</td></tr>
+<tr><td>Core banking</td><td>Avaliação individual rigorosa</td><td>Elevada criticidade e complexidade operacional</td></tr>
+<tr><td>Custódia e liquidação</td><td>Avaliação individual rigorosa</td><td>Elevados requisitos de consistência e confiabilidade</td></tr>
+</tbody></table></div>
+<p>A IA não torna necessariamente recomendável desenvolver internamente sistemas críticos. Ela pode, entretanto, tornar viável desenvolver capacidades específicas, mesmo quando estas pertencem ao domínio de um grande sistema comercial.</p>
+</section>
+<section id="processo"><h2>16. Um processo revisado de decisão Build vs. Buy</h2>
+<p>A arquitetura corporativa pode adotar um processo contínuo de avaliação, em vez de considerar essa decisão somente durante a aquisição inicial de um produto.</p>
+<figure class="visual flow">
+<div class="node">Identificar a capacidade de negócio<div class="caption">Descrever a necessidade, sua justificativa e seu valor</div></div><div class="arrow">↓</div>
+<div class="node">Especificar requisitos e restrições<div class="caption">Regras, integrações, segurança, volumes e níveis de serviço</div></div><div class="arrow">↓</div>
+<div class="grid two"><div class="node soft">Avaliar Build<div class="caption">Prototipação assistida por IA</div></div><div class="node soft">Avaliar Buy<div class="caption">Produtos e propostas comerciais</div></div></div><div class="arrow">↓</div>
+<div class="node">Executar avaliação comparativa<div class="caption">Mesmos requisitos, testes, cargas e critérios de aceitação</div></div><div class="arrow">↓</div>
+<div class="node">Comparar custo total, valor e risco<div class="caption">Horizonte de 3 a 5 anos, quando adequado ao ciclo de vida</div></div><div class="arrow">↓</div>
+<div class="grid three"><div class="node green">Build</div><div class="node blue">Buy</div><div class="node gold">Build + Buy</div></div><div class="arrow">↓</div>
+<div class="node">Reavaliar periodicamente a decisão<div class="caption">Custos reais, evolução tecnológica, qualidade e dependências</div></div>
+</figure>
+<p>A principal mudança consiste em tornar a prototipação interna uma alternativa de avaliação durante a própria seleção de fornecedores.</p>
+<p>Antes da contratação de determinado produto, uma organização pode utilizar agentes de programação para investigar experimentalmente a viabilidade de produzir a capacidade necessária.</p>
+<p>Não é preciso assumir que o protótipo será adequado à produção. Sua finalidade inicial é reduzir a incerteza sobre a alternativa de desenvolvimento interno.</p>
+</section>
+<section id="pesquisa"><h2>17. Proposta de pesquisa empírica</h2>
+<p>Uma lacuna identificada nesta revisão é a ausência de estudos longitudinais que comparem diretamente aplicações comerciais e aplicações equivalentes desenvolvidas com IA durante todo o ciclo de vida.</p>
+<p>Uma instituição financeira poderia investigar essa questão por meio de um estudo comparativo.</p>
+<div class="table-wrap"><table><thead><tr><th>Elemento</th><th>Proposta</th></tr></thead><tbody><tr><td>Pergunta de pesquisa</td><td>Em quais categorias de capacidades a IA torna o desenvolvimento interno mais vantajoso que a aquisição?</td></tr><tr><td>População</td><td>Capacidades de negócio de diferentes graus de complexidade e criticidade</td></tr><tr><td>Grupo A</td><td>Desenvolvimento tradicional</td></tr><tr><td>Grupo B</td><td>Desenvolvimento assistido por IA</td></tr><tr><td>Grupo C</td><td>Aquisição de software comercial</td></tr><tr><td>Período</td><td>Desenvolvimento inicial e pelo menos 12 meses de operação</td></tr><tr><td>Controle</td><td>Requisitos e critérios de aceitação equivalentes</td></tr><tr><td>Resultado</td><td>Comparação de custo, qualidade, tempo de entrega, risco e capacidade de evolução</td></tr></tbody></table></div>
+<h3>Métricas sugeridas</h3>
+<div class="table-wrap"><table><thead><tr><th>Dimensão</th><th>Métricas</th></tr></thead><tbody><tr><td>Produtividade</td><td>Horas de trabalho humano, tempo até produção</td></tr><tr><td>Custo</td><td>TCO, consumo de tokens, infraestrutura e licenciamento</td></tr><tr><td>Qualidade funcional</td><td>Percentual de critérios de aceitação atendidos</td></tr><tr><td>Qualidade estrutural</td><td>Complexidade, acoplamento, dívida técnica</td></tr><tr><td>Segurança</td><td>Vulnerabilidades identificadas e tempo de correção</td></tr><tr><td>Confiabilidade</td><td>Disponibilidade, incidentes e tempo de recuperação</td></tr><tr><td>Evolutividade</td><td>Tempo e esforço necessários para implementar alterações</td></tr><tr><td>Governança</td><td>Cobertura de rastreabilidade entre código, regras e regulamentações</td></tr><tr><td>Dependência</td><td>Custo e tempo para substituir fornecedores ou componentes</td></tr></tbody></table></div>
+<p>Uma contribuição científica relevante seria determinar experimentalmente os fatores que explicam o deslocamento da fronteira de substituição de software em diferentes contextos organizacionais.</p>
+<p>Em particular, seria possível investigar se a existência de uma especificação formalizada das regras de negócio, por exemplo em SBVR, aumenta a produtividade dos agentes de engenharia e reduz os custos de verificação e manutenção.</p>
+</section>
+<h2 class="part" id="parte-6">Parte VI. Conclusões</h2>
+<section id="avaliacao"><h2>18. Avaliação das hipóteses</h2>
+<div class="visual">
+<div class="assessment"><strong>H1 · A IA aumenta a produtividade do desenvolvimento.</strong><span class="tag good">Sustentada com ressalvas</span><div class="caption">Experimentos randomizados e meta-análise, com efeitos heterogêneos.</div></div>
+<div class="assessment"><strong>H2 · A IA reduz o custo total de propriedade.</strong><span class="tag caution">Parcialmente sustentada</span><div class="caption">Evidências de redução do esforço inicial, mas insuficiência de dados longitudinais.</div></div>
+<div class="assessment"><strong>H3 · A IA influencia decisões de aquisição.</strong><span class="tag good">Sustentada por levantamentos</span><div class="caption">Existem casos concretos e pesquisas registrando compras evitadas.</div></div>
+<div class="assessment"><strong>H4 · A IA substituirá grande parte do SaaS tradicional.</strong><span class="tag neutral">Inconclusiva</span><div class="caption">Ainda não se observa uma transferência agregada inequívoca.</div></div>
+<div class="assessment"><strong>H5 · Competências de especificação e governança se tornarão mais estratégicas.</strong><span class="tag info">Fundamentada teoricamente</span><div class="caption">Coerente com as evidências, mas necessita de validação causal direta.</div></div>
+</div>
+</section>
+<section id="conclusoes"><h2>19. As principais conclusões da pesquisa</h2>
+<p><strong>1. A IA está modificando os fundamentos econômicos do Build vs. Buy.</strong> A redução do esforço de desenvolvimento permite reavaliar decisões de aquisição anteriormente consideradas economicamente justificáveis.</p>
+<p><strong>2. A substituição de software comercial já é observável.</strong> No entanto, sua magnitude econômica permanece incerta.</p>
+<p><strong>3. Os efeitos são heterogêneos.</strong> Soluções delimitadas e capacidades específicas do negócio tendem a apresentar condições mais favoráveis à experimentação do que sistemas críticos, altamente integrados e de difícil verificação.</p>
+<p><strong>4. A redução do custo de implementação não elimina os custos de propriedade.</strong> Manutenção, segurança, conformidade e operação continuam sendo componentes fundamentais da decisão.</p>
+<p><strong>5. A estratégia híbrida pode tornar-se mais relevante.</strong> Produtos adquiridos podem coexistir com capacidades desenvolvidas internamente e integradas por APIs e agentes de IA.</p>
+<p><strong>6. A IA pode expandir o mercado de software, em vez de simplesmente substituí-lo.</strong> Necessidades organizacionais anteriormente não atendidas podem justificar o desenvolvimento de novas aplicações.</p>
+<p><strong>7. A especificação do comportamento do software pode assumir maior importância estratégica.</strong> A capacidade de explicitar intenções, regras, restrições e critérios de validação torna-se um possível fator de diferenciação.</p>
+</section>
+<section id="consideracoes"><h2>20. Considerações finais</h2>
+<p>A questão fundamental talvez não seja se a inteligência artificial destruirá o mercado de software tradicional, mas se ela alterará a divisão do trabalho entre quem consome software e quem o produz.</p>
+<p>Durante décadas, parte significativa das organizações delegou aos fornecedores de aplicações não somente a implementação de funcionalidades, mas também a definição de processos e regras incorporados aos produtos adquiridos.</p>
+<p>A IA pode permitir que essas organizações recuperem parte dessa capacidade decisória, sem necessariamente assumir a responsabilidade pelo desenvolvimento de todos os componentes tecnológicos.</p>
+<p>Sob essa perspectiva, a transformação pode ser sintetizada da seguinte forma:</p>
+<figure class="visual flow" style="text-align:left"><div class="node" style="text-align:left"><div class="caption">Modelo tradicional</div><h3>Adaptar o negócio ao software</h3><div style="font-weight:400">Organizações adquirem produtos e adaptam parte de seus processos às capacidades disponíveis.</div></div><div class="arrow">↓</div><div class="node dark" style="text-align:left"><div class="caption">Modelo emergente</div><h3 style="color:white">Adaptar o software ao negócio</h3><div style="font-weight:400">Organizações especificam suas necessidades e combinam produtos, serviços e aplicações próprias para atendê-las.</div></div></figure>
+<p>A tese mais defensável, considerando as evidências disponíveis, não é a de que o desenvolvimento interno substituirá o SaaS, mas a seguinte:</p>
+<blockquote><strong>À medida que a inteligência artificial reduz as barreiras à produção de software, a decisão de adquirir ou desenvolver uma solução tende a deslocar-se do custo de implementação para a capacidade de especificar, validar, operar e governar o comportamento desejado.</strong></blockquote>
+<p>Trata-se de uma hipótese de transformação da engenharia de software que encontra fundamentação econômica e evidências iniciais favoráveis, mas cuja extensão ainda precisa ser demonstrada por pesquisas longitudinais.</p>
+</section>
+<section id="referencias"><h2>Referências</h2>
+<h3>Fundamentação teórica</h3>
+<p class="ref" id="ref-barney">Barney, J. B. (1991). Firm resources and sustained competitive advantage. <em>Journal of Management, 17</em>(1), 99–120. <a href="https://doi.org/10.1177/014920639101700108">https://doi.org/10.1177/014920639101700108</a></p>
+<p class="ref" id="ref-coase">Coase, R. H. (1937). The nature of the firm. <em>Economica, 4</em>(16), 386–405. <a href="https://doi.org/10.1111/j.1468-0335.1937.tb00002.x">https://doi.org/10.1111/j.1468-0335.1937.tb00002.x</a></p>
+<p class="ref" id="ref-mata">Mata, F. J., Fuerst, W. L., &amp; Barney, J. B. (1995). Information technology and sustained competitive advantage: A resource-based analysis. <em>MIS Quarterly, 19</em>(4), 487–505. <a href="https://doi.org/10.2307/249630">https://doi.org/10.2307/249630</a></p>
+<p class="ref" id="ref-williamson">Williamson, O. E. (1991). Comparative economic organization: The analysis of discrete structural alternatives. <em>Administrative Science Quarterly, 36</em>(2), 269–296. <a href="https://doi.org/10.2307/2393356">https://doi.org/10.2307/2393356</a></p>
+<h3>Pesquisas científicas e documentos de trabalho</h3>
+<p class="ref" id="ref-agarwal">Agarwal, S., He, H., &amp; Vasilescu, B. (2026). <em>AI IDEs or autonomous agents? Measuring the impact of coding agents on software development</em> [Preprint]. arXiv. <a href="https://arxiv.org/abs/2601.13597">https://arxiv.org/abs/2601.13597</a></p>
+<p class="ref" id="ref-becker">Becker, J., Rush, N., Barnes, E., &amp; Rein, D. (2025). <em>Measuring the impact of early-2025 AI on experienced open-source developer productivity</em> [Preprint]. arXiv. <a href="https://arxiv.org/abs/2507.09089">https://arxiv.org/abs/2507.09089</a></p>
+<p class="ref" id="ref-cui">Cui, K. Z., Demirer, M., Jaffe, S., Musolff, L., Peng, S., &amp; Salz, T. (2026). The effects of generative AI on high-skilled work: Evidence from three field experiments with software developers. <em>Management Science, 72</em>(11), 9408–9420. <a href="https://doi.org/10.1287/mnsc.2025.00535">https://doi.org/10.1287/mnsc.2025.00535</a></p>
+<p class="ref" id="ref-demirer">Demirer, M., Musolff, L., &amp; Yang, L. (2026). <em>Writing code vs. shipping code: Productivity effects across generations of AI coding tools</em> (Working Paper No. 35275). National Bureau of Economic Research. <a href="https://doi.org/10.3386/w35275">https://doi.org/10.3386/w35275</a></p>
+<p class="ref" id="ref-klotz">Klotz, D. (2026). <em>The buy-or-build decision, revisited: How agentic AI changes the economics of enterprise software</em> [Preprint]. arXiv. <a href="https://arxiv.org/abs/2604.26482">https://arxiv.org/abs/2604.26482</a></p>
+<p class="ref" id="ref-maier">Maier, S., Gunzenhäuser, M., Schweisthal, J., Schneider, M., &amp; Feuerriegel, S. (2026). <em>A meta-analysis of the effect of generative AI on productivity and learning in programming</em> [Preprint]. arXiv. <a href="https://arxiv.org/abs/2605.04779">https://arxiv.org/abs/2605.04779</a></p>
+<p class="ref" id="ref-malo">Malo, R. C., Yu, Z., &amp; Qiu, T. (2026). <em>The customer is the builder: How AI coding agents are rewriting the economics of software</em> [Preprint]. arXiv. <a href="https://arxiv.org/abs/2610.30307">https://arxiv.org/abs/2610.30307</a></p>
+<p class="ref" id="ref-peng">Peng, S., Kalliamvakou, E., Cihon, P., &amp; Demirer, M. (2023). <em>The impact of AI on developer productivity: Evidence from GitHub Copilot</em> [Preprint]. arXiv. <a href="https://arxiv.org/abs/2302.06590">https://arxiv.org/abs/2302.06590</a></p>
+<h3>Relatórios técnicos e pesquisas de mercado</h3>
+<p class="ref" id="ref-harvey">Harvey, N., &amp; DeBellis, D. (2025, 23 de setembro). <em>Announcing the 2025 DORA report: State of AI-assisted software development</em>. Google Cloud. <a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report">https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report</a></p>
+<p class="ref" id="ref-iconiq">ICONIQ. (2026). <em>From first meeting to first contract: How enterprises buy AI</em>. <a href="https://www.iconiq.com/growth/insights/from-first-meeting-to-first-contract-how-enterprises-buy-ai">https://www.iconiq.com/growth/insights/from-first-meeting-to-first-contract-how-enterprises-buy-ai</a></p>
+<p class="ref" id="ref-kirkpatrick">Kirkpatrick, K. (2026, 17 de junho). <em>Enterprises maintain 56% build-in-house preference despite SaaS strengths</em>. The Futurum Group. <a href="https://futurumgroup.com/press-release/enterprises-maintain-56-build-in-house-preference-despite-saas-strengths/">https://futurumgroup.com/press-release/enterprises-maintain-56-build-in-house-preference-despite-saas-strengths/</a></p>
+<p class="ref" id="ref-menlo25">Menlo Ventures. (2025). <em>2025: The state of generative AI in the enterprise</em>. <a href="https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/">https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/</a></p>
+<p class="ref" id="ref-menlo26">Menlo Ventures. (2026). <em>2026: The state of enterprise AI</em>. <a href="https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/">https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/</a></p>
+<p class="ref" id="ref-metr">METR. (2026, 24 de fevereiro). <em>We are changing our developer productivity experiment design</em>. <a href="https://metr.org/blog/2026-02-24-uplift-update/">https://metr.org/blog/2026-02-24-uplift-update/</a></p>
+<p class="ref" id="ref-stack-a">Stack Exchange Inc. (2026a). <em>Did you build tools with AI assistance?</em> Stack Overflow Developer Survey 2026. <a href="https://survey.stackoverflow.co/2026/technology/data/build-tool-ai">https://survey.stackoverflow.co/2026/technology/data/build-tool-ai</a></p>
+<p class="ref" id="ref-stack-b">Stack Exchange Inc. (2026b). <em>Did your team build tools?</em> Stack Overflow Developer Survey 2026. <a href="https://survey.stackoverflow.co/2026/technology/data/build-tool">https://survey.stackoverflow.co/2026/technology/data/build-tool</a></p>
+<p class="ref" id="ref-tinkoff">Tinkoff, D., Van der Veken, L., Chui, M., &amp; Balakrishnan, T. (2026, 25 de agosto). <em>The state of AI in 2026: On the road to ROI</em>. McKinsey &amp; Company. <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai">https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai</a></p>
+<h3>Artigos que motivaram a pesquisa</h3>
+<p class="ref" id="ref-monsanto-a">Monsanto, B. (2026a, 9 de fevereiro). <em>How IT pros can weigh their options as AI makes building software in-house easier than ever</em>. IT Brew. <a href="https://www.itbrew.com/stories/2026/02/09/how-it-pros-can-weigh-their-options-as-ai-makes-building-software-in-house-easier-than-ever">https://www.itbrew.com/stories/2026/02/09/how-it-pros-can-weigh-their-options-as-ai-makes-building-software-in-house-easier-than-ever</a></p>
+<p class="ref" id="ref-monsanto-b">Monsanto, B. (2026b, 24 de abril). <em>Why Snyk chose to build a new lead qualification system over buying</em>. IT Brew. <a href="https://www.itbrew.com/stories/2026/04/24/why-snyk-chose-to-build-a-new-lead-qualification-system-over-buying">https://www.itbrew.com/stories/2026/04/24/why-snyk-chose-to-build-a-new-lead-qualification-system-over-buying</a></p>
+</section>
+    </main>
+  </div>
+</div>
+
+<footer class="footer">Build vs. Buy na era da IA agêntica · Pesquisa de literatura científica e de mercado · Dezembro de 2026</footer>
+
+<script>
+(function(){
+"use strict";
+const get=id=>document.getElementById(id);
+const frontiers={
+ before:{path:"M54 270 L54 168 Q117 196 173 270 Z",status:"O desenvolvimento interno é economicamente viável para um conjunto mais restrito de aplicações."},
+ current:{path:"M54 270 L54 80 Q200 112 301 270 Z",status:"A IA pode tornar viável a construção de soluções mais complexas, anteriormente adquiridas de fornecedores."},
+ future:{path:"M54 270 L54 30 Q270 51 398 270 Z",status:"Se os custos de verificação, manutenção e operação também diminuírem, a fronteira poderá continuar avançando."}
+};
+document.querySelectorAll("[data-frontier]").forEach(button=>button.addEventListener("click",()=>{
+ const v=button.dataset.frontier;
+ document.querySelectorAll("[data-frontier]").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
+ get("frontier-fill").setAttribute("d",frontiers[v].path);
+ get("frontier-mid").setAttribute("stroke-width",v==="current"?3:1.5);
+ get("frontier-mid").setAttribute("stroke-dasharray",v==="current"?"0":"5 5");
+ get("frontier-mid").setAttribute("opacity",v==="before"?".3":"1");
+ get("frontier-future").setAttribute("display",v==="future"?"inline":"none");
+ get("frontier-status").textContent=frontiers[v].status;
+}));
+let years=3;
+const money=n=>new Intl.NumberFormat("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0}).format(n*1000);
+const values=["initial","reduction","operation","license"];
+function update(){
+ const initial=Number(get("initial").value),reduction=Number(get("reduction").value),operation=Number(get("operation").value),license=Number(get("license").value);
+ get("initial-label").textContent=money(initial);
+ get("reduction-label").textContent=reduction+"%";
+ get("operation-label").textContent=money(operation);
+ get("license-label").textContent=money(license);
+ const traditional=initial+operation*years,assisted=initial*(1-reduction/100)+operation*years,buy=80+license*years;
+ const max=Math.max(traditional,assisted,buy,1);
+ for(const [name,n] of Object.entries({traditional,assisted,buy})){
+  get(name+"-label").textContent=money(n);
+  get(name+"-bar").style.width=(n/max*100)+"%";
+ }
+ get("cost-title").textContent="Custo total em "+years+(years===1?" ano":" anos");
+ get("difference").textContent=money(Math.abs(buy-assisted));
+ get("difference").className="kpi "+(assisted<=buy?"positive":"warning");
+ get("decision").textContent=assisted===buy?"As alternativas apresentam o mesmo custo.":assisted<buy?"O desenvolvimento assistido por IA é mais barato neste cenário.":"A aquisição é mais barata neste cenário.";
+ document.querySelectorAll("[data-year]").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.year)===years)));
+}
+values.forEach(id=>get(id).addEventListener("input",update));
+document.querySelectorAll("[data-year]").forEach(b=>b.addEventListener("click",()=>{years=Number(b.dataset.year);update()}));
+get("reset").addEventListener("click",()=>{get("initial").value=600;get("reduction").value=60;get("operation").value=150;get("license").value=300;years=3;update()});
+update();
+})();
+</script>
+</body>
+</html>
